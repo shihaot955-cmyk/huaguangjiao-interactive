@@ -12,7 +12,7 @@
 #shade{position:absolute;inset:0;pointer-events:none;background:linear-gradient(180deg,rgba(2,14,23,.5),transparent 23%,transparent 72%,rgba(2,14,23,.48));z-index:1}
 #hud{position:absolute;inset:0;z-index:3;pointer-events:none}.hudbox{position:absolute;background:rgba(4,23,34,.58);border:1px solid rgba(220,231,222,.16);backdrop-filter:blur(10px);padding:10px 13px;pointer-events:auto}.brand{left:18px;top:16px}.eyebrow{font:10px ui-monospace,monospace;letter-spacing:.18em;color:#b9c8c3}.chapter{font:12px ui-monospace,monospace;letter-spacing:.1em;margin-top:5px}.progress{width:180px;height:2px;background:#ffffff30;margin-top:9px}.progress i{display:block;width:0;height:100%;background:var(--gold);transition:width .3s}
 #mission{left:18px;top:88px;max-width:260px}.label{font:9px ui-monospace,monospace;letter-spacing:.16em;color:var(--gold);display:block;margin-bottom:5px}#mission strong{font-size:12px;font-weight:500;line-height:1.5}.stats{right:18px;top:16px;text-align:right;font:10px ui-monospace,monospace;color:#d2dfd9;line-height:1.8}
-#scan{position:absolute;right:18px;top:84px;pointer-events:auto}#audioToggle{position:absolute;right:18px;top:132px;pointer-events:auto;font-size:11px;padding:8px 11px}#pickupTray{position:absolute;right:14px;top:180px;width:170px;max-height:42vh;overflow:auto;pointer-events:auto;background:rgba(4,23,34,.78);border:1px solid rgba(220,231,222,.2);backdrop-filter:blur(9px);padding:9px;display:none}#pickupTray.show{display:block}#pickupTray h4{margin:0 0 8px;font-size:10px;letter-spacing:.12em;color:#d1b27b}#pickupItems{display:grid;gap:7px}.pickup-chip{display:flex;align-items:center;gap:8px;padding:6px;background:#d8d5c8;color:#183442;border:1px solid #fff;font-size:10px;touch-action:none}.pickup-chip canvas{width:42px;height:34px;background:#b8c0b6;flex:none}.pickup-chip.used{opacity:.35}#scan{z-index:4}#use{position:absolute;right:18px;bottom:26px;min-width:108px;pointer-events:auto}#lookHelp{position:absolute;right:140px;bottom:34px;font-size:10px;color:#d5e2dfaa}
+#scan{position:absolute;right:18px;top:84px;pointer-events:auto}#audioToggle{position:absolute;right:18px;top:132px;pointer-events:auto;font-size:11px;padding:8px 11px}#pickupTray{position:absolute;right:14px;top:180px;width:170px;max-height:42vh;overflow:auto;pointer-events:auto;background:rgba(4,23,34,.78);border:1px solid rgba(220,231,222,.2);backdrop-filter:blur(9px);padding:9px;display:none}#pickupTray.show{display:block}#pickupTray h4{margin:0 0 8px;font-size:10px;letter-spacing:.12em;color:#d1b27b}#pickupItems{display:grid;gap:7px}.pickup-chip{min-height:48px}.pickup-chip span{line-height:1.35}.pickup-chip{display:flex;align-items:center;gap:8px;padding:6px;background:#d8d5c8;color:#183442;border:1px solid #fff;font-size:10px;touch-action:none}.pickup-chip canvas{width:42px;height:34px;background:#b8c0b6;flex:none}.pickup-chip.used{opacity:.35}#scan{z-index:4}#use{position:absolute;right:18px;bottom:26px;min-width:108px;pointer-events:auto}#lookHelp{position:absolute;right:140px;bottom:34px;font-size:10px;color:#d5e2dfaa}
 #joystick{position:absolute;left:22px;bottom:22px;width:116px;height:116px;border-radius:50%;border:1px solid #d5e2df66;background:rgba(8,35,48,.55);backdrop-filter:blur(7px);pointer-events:auto;touch-action:none;box-shadow:0 10px 32px #0005,inset 0 0 22px #a8d4d222}
 #stick{position:absolute;left:36px;top:36px;width:42px;height:42px;border-radius:50%;background:linear-gradient(145deg,#f0eadb,#aebeb7);border:1px solid #fff;box-shadow:0 3px 16px #0008}
 #vertical{position:absolute;left:150px;bottom:34px;display:flex;flex-direction:column;gap:6px;pointer-events:auto}#vertical button{width:38px;height:38px;padding:0;font-size:16px}
@@ -20,9 +20,12 @@
 #hint{position:absolute;top:22%;left:50%;transform:translateX(-50%);background:#071d2bd9;border:1px solid var(--line);padding:10px 15px;font-size:12px;opacity:0;transition:opacity .25s;white-space:nowrap}#hint.show{opacity:1}
 .overlay{position:absolute;inset:0;z-index:8;display:flex;align-items:center;justify-content:center;padding:18px;background:rgba(2,13,21,.62);backdrop-filter:blur(9px)}.sheet{width:min(760px,95vw);max-height:91vh;overflow:auto;background:linear-gradient(145deg,rgba(14,43,56,.98),rgba(5,22,33,.98));border:1px solid rgba(220,203,165,.34);padding:clamp(20px,4vw,38px);box-shadow:0 30px 100px #0009}.kicker{font:10px ui-monospace,monospace;letter-spacing:.2em;color:var(--gold)}h1,h2,h3{font-family:"Songti SC",STSong,serif;font-weight:400;margin:12px 0}h1{font-size:clamp(36px,6vw,66px);line-height:1.1;letter-spacing:.07em}h2{font-size:clamp(26px,4vw,38px)}h3{font-size:22px}p{font-size:13px;line-height:1.85;color:#c2d0ce}.rule{height:1px;background:linear-gradient(90deg,var(--gold),transparent);margin:18px 0}.meta{display:flex;gap:16px;flex-wrap:wrap;font:9px ui-monospace,monospace;letter-spacing:.12em;color:#9fb5b4}.actions{display:flex;gap:9px;flex-wrap:wrap;margin-top:18px}.fact{border-top:1px solid var(--line);padding:11px 0}.fact b{display:block;color:#ead9b8;font-size:12px;margin-bottom:4px}.fact span{font-size:12px;line-height:1.7;color:#b8c9c7}.two{display:grid;grid-template-columns:1fr 1fr;gap:18px}.card{border:1px solid var(--line);padding:13px;background:#ffffff08}.card h3{font-size:19px}.small{font-size:10px;color:#9eb2b2;line-height:1.7}.depthbar{display:flex;gap:6px;flex-wrap:wrap;margin:15px 0}.depthbar button{font-size:11px;padding:8px 10px}.depthbar button.active{border-color:var(--gold);color:#f2d6a1;background:#8b6a352e}
 #restore{display:grid;grid-template-columns:minmax(220px,.9fr) 1.1fr;gap:18px;align-items:center;margin-top:14px}.vesselView{min-height:280px;background:radial-gradient(ellipse at center,#416779,#0a2636 72%);border:1px solid var(--line);display:grid;place-items:center;position:relative;overflow:hidden}.vesselView canvas{width:100%;height:280px}.slots{display:grid;gap:8px}.slot{border:1px dashed #d5c49b88;min-height:56px;padding:10px;display:flex;align-items:center;justify-content:space-between;color:#d4ded8;font-size:12px}.slot.done{border-style:solid;border-color:#9dc9b5;background:#5a947b24}.shards{display:grid;gap:9px;margin-top:12px}.shard{display:flex;align-items:center;gap:10px;min-width:0;padding:8px;background:#d9d3c5;color:#183442;border:1px solid #fff;font-size:11px;touch-action:none;text-align:left}.shard canvas{width:68px;height:52px;flex:none;background:#aeb8ad}.shard.dragging{opacity:.5;transform:scale(.96)}#restore{grid-template-columns:minmax(250px,1.1fr) minmax(190px,.9fr)}.restoreStage{position:relative;min-height:340px;background:radial-gradient(ellipse at center,#416779,#0a2636 72%);border:1px solid var(--line);overflow:hidden}.restoreStage canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:none}.restoreStage .dropHint{position:absolute;bottom:10px;left:10px;right:10px;text-align:center;font-size:10px;color:#d8e7e3;background:#071d2bbd;padding:7px;pointer-events:none}.referenceShot{margin:8px 0 12px;border:1px solid var(--line);padding:6px;background:#ffffff08}.referenceShot img{width:100%;max-height:118px;object-fit:contain;background:#101d26;display:block}.referenceShot figcaption{font-size:9px;line-height:1.5;color:#aebfbd;margin-top:5px}.shard.selected{outline:2px solid var(--gold);outline-offset:2px}.archiveList{display:grid;grid-template-columns:repeat(2,1fr);gap:9px}.archiveItem{border:1px solid var(--line);padding:12px;background:#ffffff08}.archiveItem b{display:block;font-size:12px;margin-bottom:4px}.archiveItem span{font-size:10px;color:#aebfbd;line-height:1.6}
+#depthPanel{justify-content:flex-start;align-items:stretch;padding:2vh 2vw;background:linear-gradient(90deg,rgba(2,13,21,.56) 0%,rgba(2,13,21,.18) 42%,rgba(2,13,21,0) 72%);backdrop-filter:none!important}
+#depthPanel .sheet{width:min(420px,42vw);max-height:96vh;align-self:center;margin:0;background:linear-gradient(145deg,rgba(7,30,43,.88),rgba(4,19,30,.78));backdrop-filter:none;box-shadow:0 18px 65px #0005}
+#depthPanel .depthbar{max-width:100%}#depthPanel .depthbar button{font-size:10px;padding:7px 8px}
 #orientation{display:none;position:absolute;inset:0;z-index:20;background:#061a25;align-items:center;justify-content:center;text-align:center;padding:30px}
 @media(orientation:portrait) and (max-width:900px){#orientation{display:flex}#app{visibility:hidden}}
-@media(max-width:680px){#audioToggle{right:10px;top:119px}#pickupTray{right:8px;top:164px;width:132px;max-height:35vh;padding:6px}.pickup-chip{font-size:9px}.pickup-chip canvas{width:34px;height:28px}.two{grid-template-columns:1fr}.sheet{padding:20px}.stats{font-size:8px}.brand{left:10px;top:10px}.progress{width:125px}#mission{left:10px;top:76px;max-width:185px;padding:8px 10px}#mission strong{font-size:10px}#scan{right:10px;top:75px;padding:9px}#use{right:10px;bottom:16px;min-width:88px;padding:10px}#lookHelp{right:108px;bottom:24px;font-size:9px}#joystick{left:10px;bottom:12px;width:96px;height:96px}#stick{left:27px;top:27px}#vertical{left:114px;bottom:19px}#vertical button{width:32px;height:32px}#restore{grid-template-columns:1fr}.restoreStage{min-height:250px}.vesselView{min-height:210px}.vesselView canvas{height:210px}.archiveList{grid-template-columns:1fr}}
+@media(max-width:680px){#depthPanel{padding:10px;align-items:flex-start}#depthPanel .sheet{width:min(390px,88vw);max-height:88vh;margin-top:2vh;padding:16px}#audioToggle{right:10px;top:119px}#pickupTray{right:8px;top:164px;width:132px;max-height:35vh;padding:6px}.pickup-chip{font-size:9px}.pickup-chip canvas{width:34px;height:28px}.two{grid-template-columns:1fr}.sheet{padding:20px}.stats{font-size:8px}.brand{left:10px;top:10px}.progress{width:125px}#mission{left:10px;top:76px;max-width:185px;padding:8px 10px}#mission strong{font-size:10px}#scan{right:10px;top:75px;padding:9px}#use{right:10px;bottom:16px;min-width:88px;padding:10px}#lookHelp{right:108px;bottom:24px;font-size:9px}#joystick{left:10px;bottom:12px;width:96px;height:96px}#stick{left:27px;top:27px}#vertical{left:114px;bottom:19px}#vertical button{width:32px;height:32px}#restore{grid-template-columns:1fr}.restoreStage{min-height:250px}.vesselView{min-height:210px}.vesselView canvas{height:210px}.archiveList{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -32,7 +35,7 @@
  <div class="hudbox brand"><div class="eyebrow">DIGITAL ARCHAEOLOGY / SOUTH CHINA SEA</div><div class="chapter" id="chapter">PROLOGUE / DESCENT</div><div class="progress"><i id="bar"></i></div></div>
  <div class="hudbox" id="mission"><span class="label">CURRENT OBJECTIVE</span><strong id="missionText">完成海域观察，抵达华光礁Ⅰ号遗址</strong></div>
  <div class="stats"><div id="depth">DEPTH 00 m</div><div id="oxygen">O₂ 100%</div><div id="heading">HEADING 000°</div><div id="collected">ARCHIVE 00 / 04</div></div>
- <button id="scan">声呐扫描</button><button id="audioToggle">♫ 环境声：开启</button><button id="use" class="primary">拾取 / 互动</button><aside id="pickupTray"><h4>RECOVERED SHARDS / 已拾取瓷片</h4><div id="pickupItems"></div></aside>
+ <button id="scan">声呐扫描</button><button id="audioToggle">♫ 海洋声景：开启</button><button id="use" class="primary">拾取 / 互动</button><aside id="pickupTray"><h4>RECOVERED SHARDS / 已拾取瓷片</h4><div id="pickupItems"></div></aside>
  <div id="lookHelp">右侧拖动：环视镜头</div>
  <div id="joystick"><div id="stick"></div></div>
  <div id="vertical"><button id="up" aria-label="上浮">↑</button><button id="down" aria-label="下潜">↓</button></div>
@@ -65,7 +68,7 @@ const $=id=>document.getElementById(id);
 const canvas=$('world');
 let renderer,scene,camera,clock,water,player,shipGroup,raycaster,resizeObserver;
 let stage='intro',depthStep=0,move={x:0,y:0},vertical=0,lookPointer=null,lastLook={x:0,y:0},yaw=0,pitch=0;
-let oxygen=100,scanUntil=0,toastTimer,nearTarget=null,targets=[],found=new Set(),archive=[],restored=false,selectedShard=null,inventory=[],audioCtx=null,audioNodes=[],audioOn=false,depthGroups=[],flashlight,flashCone,restoreState=null;
+let oxygen=100,scanUntil=0,toastTimer,nearTarget=null,targets=[],found=new Set(),archive=[],restored=false,restoredArtifacts=new Set(),selectedShard=null,inventory=[],audioCtx=null,audioNodes=[],audioOn=false,depthGroups=[],flashlight,flashCone,restoreState=null,descentCueNodes=[];
 const visitedDepth=new Set();
 const depthInfo=[
  {d:'0–5 m',title:'海面与礁盘上方',text:'南海西沙海域的海面受风浪与日照影响。阳光在海面形成反射与折射，礁盘浅水区常呈现明亮的蓝绿颜色。这里是进入珊瑚礁生态系统的入口。',env:'强日照、海面波动明显；浅水处能见度受浪涌、悬浮颗粒和天气影响。',life:'可观察海鸟、海面鱼群，以及浅水礁区的鱼类活动。海鸟并不生活在水下，镜头可在水面阶段看到它们。',depth:2},
@@ -110,7 +113,7 @@ function makeCeramicTexture(kind){
 }
 function createPottery(kind,pos,scale=1){
  const g=new THREE.Group();g.position.set(...pos);g.scale.setScalar(scale);
- const glaze=new THREE.MeshStandardMaterial({map:makeCeramicTexture(kind==='celadon'?'celadon':kind),color:0xffffff,roughness:.28,metalness:0.02});
+ const glaze=new THREE.MeshStandardMaterial({map:makeCeramicTexture(kind==='celadon'?'celadon':kind),color:0xc3c9bb,roughness:.58,metalness:0.0});
  let body;
  if(kind==='ewer'){
    body=new THREE.Mesh(new THREE.LatheGeometry([new THREE.Vector2(0,0),new THREE.Vector2(.18,0),new THREE.Vector2(.28,.12),new THREE.Vector2(.42,.36),new THREE.Vector2(.38,.58),new THREE.Vector2(.25,.78),new THREE.Vector2(.16,.95),new THREE.Vector2(.19,1.02)],24),glaze);
@@ -171,8 +174,31 @@ function makeHull(){
  }
  // Detached timber, broken plank ends and encrustation. Keep the main silhouette visible.
  for(let i=0;i<12;i++){const plank=new THREE.Mesh(new THREE.BoxGeometry(.16,.13,1.1+Math.random()*1.6),wood);plank.position.set((Math.random()-.5)*5,-.35+Math.random()*.5,(Math.random()-.5)*14);plank.rotation.y=(Math.random()-.5)*.7;plank.rotation.z=(Math.random()-.5)*.3;shipGroup.add(plank)}
- for(let i=0;i<16;i++)makeCoral(shipGroup,(Math.random()-.5)*4.6,-.5+Math.random()*.8,(Math.random()-.5)*13,.45+Math.random()*.65,i%2?0x657d6d:0x9a9274);
- shipGroup.position.set(0,-2.25,-9);shipGroup.rotation.y=-.16;
+ // Continuous outer strakes make the V-shaped hull silhouette readable from a distance.
+ for(const side of [-1,1]){
+   for(let row=0;row<4;row++){
+     const y=-.10+row*.13, x=side*(1.18+row*.34);
+     const curve=new THREE.CatmullRomCurve3([
+       new THREE.Vector3(side*.18,-.48,-8.05),new THREE.Vector3(side*.72,-.30,-6.7),
+       new THREE.Vector3(x,y,-4.8),new THREE.Vector3(x+.05*side,y,0),
+       new THREE.Vector3(x*.78,y+.08,5.9),new THREE.Vector3(side*.42,-.08,7.55)
+     ]);
+     const strake=new THREE.Mesh(new THREE.TubeGeometry(curve,90,.095,8,false),wood);shipGroup.add(strake);
+   }
+ }
+ // Raised bow/stern stem fragments and a broken gunwale outline help read the wreck as a ship, not loose timber.
+ for(const end of [-1,1]){
+   const stemCurve=new THREE.CatmullRomCurve3([new THREE.Vector3(0,-.5,end*7.6),new THREE.Vector3(0,-.12,end*7.9),new THREE.Vector3(0,.42,end*7.35)]);
+   shipGroup.add(new THREE.Mesh(new THREE.TubeGeometry(stemCurve,24,.17,9,false),edge));
+   for(const side of [-1,1]){
+     const railCurve=new THREE.CatmullRomCurve3([new THREE.Vector3(side*1.25,.18,end*6.7),new THREE.Vector3(side*1.75,.28,end*5.6),new THREE.Vector3(side*2.05,.22,end*3.9)]);
+     shipGroup.add(new THREE.Mesh(new THREE.TubeGeometry(railCurve,24,.09,7,false),wood));
+   }
+ }
+ // Broken cross-beams and irregular coral accretions are clustered around the surviving bottom structure.
+ for(let i=0;i<22;i++){const plank=new THREE.Mesh(new THREE.BoxGeometry(.13,.12,.8+Math.random()*2.2),wood);plank.position.set((Math.random()-.5)*5,-.42+Math.random()*.55,(Math.random()-.5)*14);plank.rotation.y=(Math.random()-.5)*.9;plank.rotation.z=(Math.random()-.5)*.4;shipGroup.add(plank)}
+ for(let i=0;i<22;i++)makeCoral(shipGroup,(Math.random()-.5)*4.7,-.5+Math.random()*.8,(Math.random()-.5)*14,.35+Math.random()*.9,i%2?0x657d6d:0x9a9274);
+ shipGroup.scale.set(1.8,1.12,1.12);shipGroup.position.set(0,-2.18,-8.3);shipGroup.rotation.y=-.16;
 }
 
 function makeFish(parent,x,y,z,color=0x9bbdba){
@@ -209,17 +235,28 @@ function setup(){
  for(let i=0;i<28;i++){const f=makeFish(scene,(Math.random()-.5)*25,-1.8+Math.random()*3,-4-Math.random()*24,[0xa9c9c1,0x9d9a70,0x789c9b][i%3]);f.userData.phase=Math.random()*6.28;f.userData.baseX=f.position.x;f.userData.baseZ=f.position.z}
  buildDepthWorlds();depthGroups.forEach((g,n)=>g.visible=n===1);
  makeHull();
- // Four separate discoverables, spaced through the wreck survey zone
- const ewer=createPottery('ewer',[-5,-2.55,-8],1.15);ewer.visible=false;scene.add(ewer);
- const bowl=createPottery('bowl',[4,-2.8,-5],1.1);bowl.visible=false;scene.add(bowl);
- const bottle=createPottery('bottle',[7,-2.8,-13],1.05);bottle.visible=false;scene.add(bottle);
- // Individual broken sherds are scattered around the archaeological cargo area; each pickup is a separate find.
- const shardDefs=[
-  ['ewer',[-5.8,-3.28,-7.2]],['ewer',[-4.5,-3.27,-8.2]],['ewer',[-5.1,-3.26,-9.1]],['ewer',[-6.3,-3.27,-9.4]],
-  ['ji-bowl',[3.4,-3.27,-4.2]],['ji-bowl',[4.4,-3.27,-5.2]],['ji-bowl',[5.2,-3.27,-5.8]],['ji-bowl',[3.8,-3.27,-6.3]],
-  ['flower-bottle',[6.2,-3.27,-12.3]],['flower-bottle',[7.3,-3.27,-13.1]],['flower-bottle',[8.1,-3.27,-13.8]],['flower-bottle',[6.8,-3.27,-14.4]]
+ // Complete ceramic forms are not arranged upright like display cases: they lie at irregular angles,
+ // partly covered by carbonate sand and reef growth. Their discovery is visual, not beacon-led.
+ const ceramicFinds=[
+   ['ewer',[-5.7,-3.13,-8.2],.84,[1.18,.28,-.54]],
+   ['bowl',[3.8,-3.20,-5.1],.90,[1.42,.12,.36]],
+   ['bottle',[7.0,-3.10,-13.2],.78,[1.28,-.32,.62]]
  ];
- shardDefs.forEach(([kind,pos],i)=>{const sh=makeShardMesh(kind,i%4,pos);scene.add(sh);addTarget(kind+'-'+i%4+'-'+i,kind==='ewer'?'青白釉执壶瓷片':kind==='ji-bowl'?'青釉刻划纹碗瓷片':'青白釉花口瓶瓷片',sh,'shard');});
+ ceramicFinds.forEach(([kind,pos,sc,rot])=>{const obj=createPottery(kind,pos,sc);obj.rotation.set(...rot);obj.traverse(m=>{if(m.isMesh){m.material.roughness=.68;m.material.color.multiplyScalar(.84)}});scene.add(obj);});
+ // Twelve sherds are scattered irregularly in three cargo clusters. Vary size, tilt and partial burial;
+ // they remain visually subdued until the diver approaches or uses sonar.
+ const clusters=[{kind:'ewer',x:-5.4,z:-8.0},{kind:'ji-bowl',x:3.9,z:-5.3},{kind:'flower-bottle',x:7.0,z:-13.0}];
+ let shardIndex=0;
+ clusters.forEach(cluster=>{
+   for(let j=0;j<4;j++){
+     const pos=[cluster.x+(Math.random()-.5)*3.0,-3.34+Math.random()*.13,cluster.z+(Math.random()-.5)*3.2];
+     const sh=makeShardMesh(cluster.kind,j,pos);const size=.58+Math.random()*.82;sh.scale.set(size,size*(.72+Math.random()*.5),size);
+     sh.rotation.set(-Math.PI/2+(Math.random()-.5)*.72,Math.random()*Math.PI,(Math.random()-.5)*Math.PI);
+     sh.userData.baseOpacity=.88;sh.userData.searchHidden=true;
+     sh.traverse(m=>{if(m.isMesh){m.material= m.material.clone();m.material.color.multiplyScalar(.74+Math.random()*.16);m.material.roughness=.7}});
+     scene.add(sh);addTarget(cluster.kind+'-'+j+'-'+shardIndex,cluster.kind==='ewer'?'青白釉执壶瓷片':cluster.kind==='ji-bowl'?'青釉刻划纹碗瓷片':'青白釉花口瓶瓷片',sh,'shard');shardIndex++;
+   }
+ });
  const timber=new THREE.Mesh(new THREE.BoxGeometry(2.7,.18,.25),makeWoodMaterial());timber.position.set(-7,-2.9,-3);timber.rotation.z=.13;scene.add(timber);
  addTarget('hull','船体木构件 / 龙骨与肋骨',timber,'hull');
  player=new THREE.Vector3(0,0.1,5);
@@ -236,7 +273,7 @@ function addTarget(id,label,obj,type){
  beacon.position.y=.04;marker.add(beacon);
  const stem=new THREE.Mesh(new THREE.CylinderGeometry(.012,.012,.72,6),new THREE.MeshBasicMaterial({color:0xd6c08f,transparent:true,opacity:.32}));
  stem.position.y=-.38;marker.add(stem);scene.add(marker);
- targets.push({id,label,obj,type,marker,done:false});
+ marker.visible=false;targets.push({id,label,obj,type,marker,done:false});
 }
 function onResize(){if(!renderer)return;camera.aspect=innerWidth/innerHeight;camera.updateProjectionMatrix();renderer.setSize(innerWidth,innerHeight);renderer.setPixelRatio(Math.min(devicePixelRatio,1.6))}
 function setLook(){const dir=new THREE.Vector3(Math.sin(yaw)*Math.cos(pitch),Math.sin(pitch),-Math.cos(yaw)*Math.cos(pitch));camera.lookAt(camera.position.clone().add(dir))}
@@ -253,7 +290,7 @@ function animate(){
    oxygen=Math.max(0,oxygen-dt*.16);if(oxygen<=0){oxygen=100;player.set(0,0.2,5);toast('氧气补给完成，已返回安全观察点')}
    let nearest=null,nd=Infinity;for(const target of targets){
      if(target.done){target.marker.visible=false;continue}
-     target.marker.visible=true;target.marker.position.y=target.obj.position.y+1.35+Math.sin(t*1.7+targets.indexOf(target))*.12;
+     const targetPos=target.obj.getWorldPosition(new THREE.Vector3());const targetDistance=player.distanceTo(targetPos);target.marker.visible=(Date.now()<scanUntil||targetDistance<3.0);target.marker.position.copy(targetPos);target.marker.position.y+=.48+Math.sin(t*1.7+targets.indexOf(target))*.08;
      const pulse=1+Math.sin(t*2.5+targets.indexOf(target))*.12;target.marker.scale.setScalar(Date.now()<scanUntil?pulse*1.35:pulse);
      const d=player.distanceTo(target.obj.getWorldPosition(new THREE.Vector3()));if(d<nd){nd=d;nearest=target}
    }
@@ -266,13 +303,13 @@ function animate(){
  }
  updateHud();renderer.render(scene,camera);
 }
-function showDepth(i){depthStep=i;const d=depthInfo[i];$('depthKicker').textContent='DESCENT / '+String(i+1).padStart(2,'0')+' · '+d.d;$('depthTitle').textContent=d.title;$('depthText').textContent=d.text;$('depthEnv').textContent=d.env;$('depthLife').textContent=d.life;$('depthTabs').innerHTML=depthInfo.map((x,n)=>`<button data-depth="${n}" class="${n===i?'active':''}">${x.d}</button>`).join('');document.querySelectorAll('[data-depth]').forEach(b=>b.onclick=()=>{showDepth(Number(b.dataset.depth));});showPanel('depthPanel');}
+function showDepth(i){depthStep=i;const d=depthInfo[i];if(audioOn)playDescentCue(i);$('depthKicker').textContent='DESCENT / '+String(i+1).padStart(2,'0')+' · '+d.d;$('depthTitle').textContent=d.title;$('depthText').textContent=d.text;$('depthEnv').textContent=d.env;$('depthLife').textContent=d.life;$('depthTabs').innerHTML=depthInfo.map((x,n)=>`<button data-depth="${n}" class="${n===i?'active':''}">${x.d}</button>`).join('');document.querySelectorAll('[data-depth]').forEach(b=>b.onclick=()=>{showDepth(Number(b.dataset.depth));});showPanel('depthPanel');}
 function beginDescent(){stage='descent';setChapter('PROLOGUE / DESCENT',.05);showDepth(0)}
 $('begin').onclick=()=>{startAmbient();beginDescent()};
 $('skipIntro').onclick=()=>{startAmbient();startExplore()};
 $('depthNext').onclick=()=>{if(depthStep<depthInfo.length-1){showDepth(depthStep+1)}else{hidePanel('depthPanel');startExplore()}};
 $('depthClose').onclick=()=>startExplore();
-function startExplore(){hidePanel('depthPanel');hidePanel('intro');stage='explore';player.set(0,.2,5);yaw=0;pitch=-.08;oxygen=100;showDepthWorld(1);if(flashlight){flashlight.intensity=2.8;flashlight.distance=15;flashCone.material.opacity=.045}scene.background.setHex(0x0a4055);scene.fog.color.setHex(0x0a4055);scene.fog.density=.018;setChapter('FIELD SURVEY / SHALLOW REEF',.28);setMission('沿船体残骸移动，逐块拾取散落瓷片；靠近后使用调查键');toast('已抵达华光礁Ⅰ号浅水遗址调查区');}
+function startExplore(){hidePanel('depthPanel');hidePanel('intro');stage='explore';player.set(0,.2,5);yaw=0;pitch=-.20;oxygen=100;setLook();showDepthWorld(1);if(flashlight){flashlight.intensity=2.8;flashlight.distance=15;flashCone.material.opacity=.045}scene.background.setHex(0x0a4055);scene.fog.color.setHex(0x0a4055);scene.fog.density=.018;setChapter('FIELD SURVEY / SHALLOW REEF',.28);setMission('沿船体残骸搜索：瓷片不会自动标记，靠近观察或使用声呐定位；同一器物集齐后自动进入修复台');toast('已抵达华光礁Ⅰ号浅水遗址调查区');}
 function addInventoryShards(targetId){
  const parts=targetId.split('-');const artifactId=parts[0]==='ji'?'ji-bowl':parts[0]==='flower'?'flower-bottle':'ewer';
  const index=Number(parts[parts.length-1]);const a=artifactData.find(x=>x.id===artifactId);if(!a)return;
@@ -280,7 +317,7 @@ function addInventoryShards(targetId){
  inventory.push({id:targetId,artifactId,index:index%a.parts.length,label:a.parts[index%a.parts.length],used:false});renderInventory();
 }
 
-function renderShardCanvas(canvas,shard){const c=canvas.getContext('2d');c.clearRect(0,0,canvas.width,canvas.height);c.fillStyle='#b9c1b5';c.fillRect(0,0,canvas.width,canvas.height);c.save();c.translate(canvas.width/2,canvas.height/2);c.rotate((shard.index-1)*.13);c.beginPath();c.moveTo(-canvas.width*.38,-canvas.height*.24);c.lineTo(canvas.width*.18,-canvas.height*.42);c.lineTo(canvas.width*.42,-canvas.height*.08);c.lineTo(canvas.width*.25,canvas.height*.38);c.lineTo(-canvas.width*.3,canvas.height*.25);c.closePath();c.fillStyle=shard.artifactId==='ji-bowl'?'#a9b9a9':'#d8d9ca';c.fill();c.strokeStyle='#e7e6d9';c.lineWidth=3;c.stroke();c.strokeStyle='rgba(95,120,105,.7)';c.lineWidth=2;if(sh.artifactId==='ewer'){for(let k=0;k<3;k++){c.beginPath();c.moveTo(-20,-10+k*7);c.lineTo(25,-10+k*7);c.stroke()}}else if(sh.artifactId==='ji-bowl'){c.beginPath();c.arc(0,0,18,0,Math.PI*2);c.stroke();c.fillStyle='rgba(75,100,83,.8)';c.font='bold 22px serif';c.textAlign='center';c.fillText('吉',0,8)}else{for(let k=0;k<4;k++){c.beginPath();c.moveTo(-18,-14+k*8);c.quadraticCurveTo(0,-20+k*8,18,-14+k*8);c.stroke()}}c.restore()}
+function renderShardCanvas(canvas,shard){const c=canvas.getContext('2d');c.clearRect(0,0,canvas.width,canvas.height);c.fillStyle='#b9c1b5';c.fillRect(0,0,canvas.width,canvas.height);c.save();c.translate(canvas.width/2,canvas.height/2);c.rotate((shard.index-1)*.13);c.beginPath();c.moveTo(-canvas.width*.38,-canvas.height*.24);c.lineTo(canvas.width*.18,-canvas.height*.42);c.lineTo(canvas.width*.42,-canvas.height*.08);c.lineTo(canvas.width*.25,canvas.height*.38);c.lineTo(-canvas.width*.3,canvas.height*.25);c.closePath();c.fillStyle=shard.artifactId==='ji-bowl'?'#a9b9a9':'#d8d9ca';c.fill();c.strokeStyle='#e7e6d9';c.lineWidth=3;c.stroke();c.strokeStyle='rgba(95,120,105,.7)';c.lineWidth=2;if(shard.artifactId==='ewer'){for(let k=0;k<3;k++){c.beginPath();c.moveTo(-20,-10+k*7);c.lineTo(25,-10+k*7);c.stroke()}}else if(shard.artifactId==='ji-bowl'){c.beginPath();c.arc(0,0,18,0,Math.PI*2);c.stroke();c.fillStyle='rgba(75,100,83,.8)';c.font='bold 22px serif';c.textAlign='center';c.fillText('吉',0,8)}else{for(let k=0;k<4;k++){c.beginPath();c.moveTo(-18,-14+k*8);c.quadraticCurveTo(0,-20+k*8,18,-14+k*8);c.stroke()}}c.restore()}
 function renderInventory(){const tray=$('pickupTray'),box=$('pickupItems');box.innerHTML='';inventory.forEach(sh=>{const b=document.createElement('div');b.className='pickup-chip'+(sh.used?' used':'');b.draggable=true;b.dataset.shard=sh.id;const cv=document.createElement('canvas');cv.width=120;cv.height=80;renderShardCanvas(cv,sh);const tx=document.createElement('span');tx.textContent=sh.label;b.append(cv,tx);b.addEventListener('dragstart',e=>e.dataTransfer.setData('text/plain',sh.id));box.appendChild(b)});tray.classList.toggle('show',inventory.length>0);}
 function getArtifactIdFromTarget(id){if(id.startsWith('ji-bowl-'))return 'ji-bowl';if(id.startsWith('flower-bottle-'))return 'flower-bottle';return 'ewer'}
 function openRecord(target){
@@ -289,14 +326,18 @@ function openRecord(target){
   archive.push('hull');addText($('panelContent'),`<div class="kicker">FIELD RECORD / HULL STRUCTURE</div><h2>船体结构记录</h2><p>已记录龙骨、龙骨翼板、抱梁肋骨和多层船板。华光礁Ⅰ号发现时仅存船底部摊散在海底，残长约18.4米、残宽约9米。此处模型是依据博物馆公布结构制作的教学性重构。</p><div class="actions"><button class="primary" id="recordNext">继续探索</button></div>`)
  }else{
   addInventoryShards(target.id);const artifactId=getArtifactIdFromTarget(target.id),data=artifactData.find(a=>a.id===artifactId);const count=inventory.filter(x=>x.artifactId===artifactId).length;if(!archive.includes(artifactId))archive.push(artifactId);
-  addText($('panelContent'),`<div class="kicker">CERAMIC SHARD RECOVERED</div><h2>${target.label}</h2><p>已拾取 1 块独立瓷片，并显示在右侧收集栏。继续在沉船周围寻找同一器物的其他碎片；每件器物分别收集、分别修复。</p><div class="fact"><b>器物资料</b><span>${data.detail}</span></div><div class="fact"><b>当前收集进度</b><span>${data.name}：${count} / 4 块</span></div><div class="actions"><button class="primary" id="recordNext">继续探索</button>${count>=4?'<button id="goRestore">进入该器物修复</button>':''}</div>`)
-  const go=$('panelContent').querySelector('#goRestore');if(go)go.onclick=()=>{hidePanel('panel');openRestoration(artifactId)};
+  const complete=count>=4;
+  addText($('panelContent'),`<div class="kicker">CERAMIC SHARD RECOVERED</div><h2>${target.label}</h2><p>瓷片已收入右侧收集栏。请留意碎片边缘、弧度与釉面纹饰；同一器物的碎片需要逐片寻找。</p><div class="fact"><b>器物资料</b><span>${data.detail}</span></div><div class="fact"><b>当前收集进度</b><span>${data.name}：${count} / 4 块</span></div><div class="actions"><button class="primary" id="recordNext">${complete?'已集齐 · 即将进入修复台':'继续寻找'}</button></div>`)
+  $('panelContent').querySelector('#recordNext').onclick=()=>{hidePanel('panel');setMission('继续寻找散落瓷片；每件器物独立收集、独立修复。')};
+  showPanel('panel');updateHud();
+  if(complete){$('recordNext').disabled=true;toast(data.name+'碎片已集齐，正在开启修复工作台');setTimeout(()=>{if(stage==='explore'){hidePanel('panel');openRestoration(artifactId)}},1050)}
+  return;
  }
  $('panelContent').querySelector('#recordNext').onclick=()=>{hidePanel('panel');setMission('继续寻找散落瓷片；每件器物收集满 4 块后即可进入对应修复台。')};
  showPanel('panel');updateHud();
 }
 $('use').onclick=()=>{if(nearTarget)openRecord(nearTarget);else if(inventory.length>=4)openRestoration()};
-$('scan').onclick=()=>{scanUntil=Date.now()+4500;let remaining=targets.filter(t=>!t.done).length;toast('声呐扫描完成：发现 '+remaining+' 个未拾取目标方向');$('hint').textContent='声呐回波：未调查目标已定位';$('hint').classList.add('show');setTimeout(()=>$('hint').classList.remove('show'),4000)};
+$('scan').onclick=()=>{scanUntil=Date.now()+5200;let remaining=targets.filter(t=>!t.done).length;targets.forEach(t=>{if(!t.done)t.marker.visible=true});toast('声呐回波：发现 '+remaining+' 处待确认目标');$('hint').textContent='声呐回波：未调查目标已定位';$('hint').classList.add('show');setTimeout(()=>$('hint').classList.remove('show'),4000)};
 function bindJoystick(){
  const base=$('joystick'),knob=$('stick');let active=false,pid=null;
  function update(e){const r=base.getBoundingClientRect();let dx=e.clientX-(r.left+r.width/2),dy=e.clientY-(r.top+r.height/2),len=Math.hypot(dx,dy),max=r.width*.31;if(len>max){dx=dx/len*max;dy=dy/len*max}knob.style.transform=`translate(${dx}px,${dy}px)`;move={x:dx/max,y:dy/max}}
@@ -339,8 +380,8 @@ function openRestoration(artifactId='ewer'){
  drawBoard();new ResizeObserver(drawBoard).observe(stageEl);
  function targetZone(x,y){const r=stageEl.getBoundingClientRect(),nx=(x-r.left)/r.width,ny=(y-r.top)/r.height;if(artifactId==='ewer'){if(nx>.62&&ny<.42)return 1;if(nx<.42&&ny>.28&&ny<.68)return 2;if(ny<.38&&nx>.38&&nx<.62)return 3;if(ny>.40&&ny<.83)return 0}else if(artifactId==='ji-bowl'){if(ny<.36)return 0;if(ny>.72)return 3;if(nx>.36&&nx<.64&&ny>.37&&ny<.55)return 2;if(ny>=.36&&ny<=.75)return 1}else{if(ny<.28)return 0;if(ny<.46)return 1;if(ny>.74)return 3;if(ny>=.42&&ny<=.76)return 2}return -1}
  function placeShard(id,x,y){const sh=shards.find(a=>a.id===id);if(!sh||sh.used)return;const zone=targetZone(x,y),expected=sh.index%4;if(zone===expected&&!placed.has(zone)){placed.set(zone,sh);sh.used=true;const b=$('shards').querySelector(`[data-shard="${id}"]`);if(b)b.classList.add('used');$('restoreFeedback').textContent='碎片断口与器型位置匹配：'+labels[zone]+' 已拼合。';drawBoard();if(placed.size===4){$('finishRestore').disabled=false;$('restoreFeedback').textContent='四块碎片已完成拼合。整器数字重构完成，可以归档。'}}else{$('restoreFeedback').textContent='位置不匹配：请对照器物轮廓、弧度和纹饰方向重新尝试。'}}
- $('shards').querySelectorAll('.shard').forEach(b=>{const id=b.dataset.shard;b.addEventListener('pointerup',e=>{if(stageEl.contains(document.elementFromPoint(e.clientX,e.clientY)))placeShard(id,e.clientX,e.clientY)});b.addEventListener('dragstart',e=>e.dataTransfer.setData('text/plain',id))});stageEl.addEventListener('dragover',e=>e.preventDefault());stageEl.addEventListener('drop',e=>{e.preventDefault();placeShard(e.dataTransfer.getData('text/plain'),e.clientX,e.clientY)});
- $('finishRestore').onclick=()=>{restored=true;hidePanel('restorePanel');stage='archive';setChapter('ARCHIVE / COMPLETE',1);$('endCount').textContent=String(found.size).padStart(2,'0');showPanel('end')};$('exitRestore').onclick=()=>{hidePanel('restorePanel');stage='explore';toast('已返回遗址调查区')};showPanel('restorePanel');
+ $('shards').querySelectorAll('.shard').forEach(b=>{const id=b.dataset.shard;b.addEventListener('pointerdown',e=>{e.preventDefault();b.classList.add('dragging');try{b.setPointerCapture(e.pointerId)}catch(_){}});b.addEventListener('pointerup',e=>{b.classList.remove('dragging');if(stageEl.contains(document.elementFromPoint(e.clientX,e.clientY)))placeShard(id,e.clientX,e.clientY)});b.addEventListener('pointercancel',()=>b.classList.remove('dragging'));b.addEventListener('dragstart',e=>e.dataTransfer.setData('text/plain',id))});stageEl.addEventListener('dragover',e=>e.preventDefault());stageEl.addEventListener('drop',e=>{e.preventDefault();placeShard(e.dataTransfer.getData('text/plain'),e.clientX,e.clientY)});
+ $('finishRestore').onclick=()=>{restored=true;restoredArtifacts.add(artifactId);hidePanel('restorePanel');stage='explore';if(restoredArtifacts.size>=3){stage='archive';setChapter('ARCHIVE / COMPLETE',1);$('endCount').textContent=String(found.size).padStart(2,'0');const stat=$('end').querySelector('.meta');if(stat)stat.innerHTML=`<span>DISCOVERED: <b id="endCount">${String(found.size).padStart(2,'0')}</b></span><span>RESTORED: ${restoredArtifacts.size} / 03</span><span>STATUS: COMPLETE</span>`;showPanel('end')}else{setChapter('FIELD SURVEY / CONTINUE',.58+restoredArtifacts.size*.12);setMission('已完成 '+restoredArtifacts.size+' / 3 件器物修复。继续探索遗址，寻找其他器物碎片。');toast('整器修复完成！可以继续寻找其他文物。')}};$('exitRestore').onclick=()=>{hidePanel('restorePanel');stage='explore';toast('已返回遗址调查区')};showPanel('restorePanel');
 }
 $('restart').onclick=()=>location.reload();
 $('viewArchive').onclick=()=>{hidePanel('end');openArchive()};
@@ -359,29 +400,44 @@ function buildDepthWorlds(){
  for(let i=0;i<7;i++){const f=makeFish(meso,(Math.random()-.5)*20,-.5+Math.random()*2,-6-Math.random()*20,0x597f8a);f.scale.setScalar(.72);f.userData.phase=Math.random()*6.28;f.userData.baseX=f.position.x;f.userData.baseZ=f.position.z;}
  for(let i=0;i<22;i++){const fan=new THREE.Group();fan.position.set((Math.random()-.5)*30,-2.2,(Math.random()-.5)*28);const m=makeMat(i%2?0x526e79:0x6b687e);for(let j=0;j<7;j++){const branch=new THREE.Mesh(new THREE.CylinderGeometry(.018,.045,1.5+Math.random()*1.8,6),m);branch.position.set((Math.random()-.5)*.8,.9,0);branch.rotation.z=(Math.random()-.5)*.7;fan.add(branch)}meso.add(fan)}
  const deep=makeGroup();
+ const abyssFloor=new THREE.Mesh(new THREE.PlaneGeometry(70,70),makeMat(0x111b25));abyssFloor.rotation.x=-Math.PI/2;abyssFloor.position.y=-3.1;deep.add(abyssFloor);
+ for(let i=0;i<34;i++){const stone=new THREE.Mesh(new THREE.DodecahedronGeometry(.35+Math.random()*.9,1),makeMat(i%2?0x1a2933:0x26333a));stone.position.set((Math.random()-.5)*32,-2.8,(Math.random()-.5)*34);stone.scale.y=.45;deep.add(stone)}
  for(let i=0;i<20;i++){const orb=new THREE.Mesh(new THREE.SphereGeometry(.09+Math.random()*.12,12,8),new THREE.MeshBasicMaterial({color:i%2?0x62d8d0:0x7a9cff,emissive:0x246d9a,transparent:true,opacity:.85}));orb.position.set((Math.random()-.5)*26,-1+Math.random()*5,-5-Math.random()*24);deep.add(orb);const glow=new THREE.PointLight(0x4ebacb,.5,3);glow.position.copy(orb.position);deep.add(glow)}
  depthGroups.forEach((g,i)=>g.visible=i===0);
 }
 function showDepthWorld(i){depthGroups.forEach((g,n)=>g.visible=n===i);scene.children.forEach(o=>{if(o.userData.reefBase)o.visible=(i===1&&stage==='explore')});if(stage==='descent'&&camera){camera.position.set(0,[3,.2,-.5,-.5][i],7);yaw=0;pitch=[-.16,-.08,-.05,-.04][i];setLook()}const colors=[0x5bb6c0,0x1d7184,0x103b5a,0x020b18];const fog=[0x70bfc5,0x1b687c,0x0b2c48,0x020914];scene.background.setHex(colors[i]);scene.fog.color.setHex(fog[i]);scene.fog.density=[.003,.012,.026,.065][i];
- if(flashlight){flashlight.intensity=i===3?4.5:2.8;flashlight.distance=i===3?22:15;flashCone.material.opacity=i===3?.10:.045}
+ if(flashlight){flashlight.intensity=i===3?1.8:i===2?2.2:1.35;flashlight.distance=i===3?19:13;flashCone.material.opacity=i===3?.055:.018}
 }
 
 function setupDepthEnvironment(){showDepthWorld(Math.min(depthStep,3));}
-function showDepth(i){depthStep=i;const d=depthInfo[i];$('depthKicker').textContent='DESCENT / '+String(i+1).padStart(2,'0')+' · '+d.d;$('depthTitle').textContent=d.title;$('depthText').textContent=d.text;$('depthEnv').textContent=d.env;$('depthLife').textContent=d.life;$('depthTabs').innerHTML=depthInfo.map((x,n)=>`<button data-depth="${n}" class="${n===i?'active':''}">${x.d}</button>`).join('');document.querySelectorAll('[data-depth]').forEach(b=>b.onclick=()=>showDepth(Number(b.dataset.depth)));setupDepthEnvironment();showPanel('depthPanel')}
+function showDepth(i){depthStep=i;const d=depthInfo[i];if(audioOn)playDescentCue(i);$('depthKicker').textContent='DESCENT / '+String(i+1).padStart(2,'0')+' · '+d.d;$('depthTitle').textContent=d.title;$('depthText').textContent=d.text;$('depthEnv').textContent=d.env;$('depthLife').textContent=d.life;$('depthTabs').innerHTML=depthInfo.map((x,n)=>`<button data-depth="${n}" class="${n===i?'active':''}">${x.d}</button>`).join('');document.querySelectorAll('[data-depth]').forEach(b=>b.onclick=()=>showDepth(Number(b.dataset.depth)));setupDepthEnvironment();showPanel('depthPanel')}
+function playDescentCue(step){
+ if(!audioCtx||!audioOn)return;
+ const now=audioCtx.currentTime;
+ const sweep=audioCtx.createOscillator(),gain=audioCtx.createGain(),filter=audioCtx.createBiquadFilter();
+ sweep.type='sine';sweep.frequency.setValueAtTime(190-step*24,now);sweep.frequency.exponentialRampToValueAtTime(Math.max(42,82-step*8),now+3.8);
+ filter.type='lowpass';filter.frequency.setValueAtTime(720,now);filter.frequency.exponentialRampToValueAtTime(170,now+3.8);
+ gain.gain.setValueAtTime(.0001,now);gain.gain.linearRampToValueAtTime(.11,now+.8);gain.gain.exponentialRampToValueAtTime(.0001,now+4.2);
+ sweep.connect(filter).connect(gain).connect(audioCtx.destination);sweep.start(now);sweep.stop(now+4.3);descentCueNodes.push(sweep);
+ // Three soft bubble glissandi rise through the stereo-less underwater space.
+ for(let k=0;k<3;k++){const b=audioCtx.createOscillator(),bg=audioCtx.createGain();b.type='sine';b.frequency.setValueAtTime(260+k*95,now+.35+k*.52);b.frequency.exponentialRampToValueAtTime(430+k*110,now+1.05+k*.52);bg.gain.setValueAtTime(.0001,now+.35+k*.52);bg.gain.linearRampToValueAtTime(.025,now+.52+k*.52);bg.gain.exponentialRampToValueAtTime(.0001,now+1.12+k*.52);b.connect(bg).connect(audioCtx.destination);b.start(now+.35+k*.52);b.stop(now+1.15+k*.52);descentCueNodes.push(b)}
+}
 function startAmbient(){
  if(audioOn)return;const AC=window.AudioContext||window.webkitAudioContext;if(!AC){toast('当前浏览器不支持环境音频');return}
  audioCtx=audioCtx||new AC();if(audioCtx.state==='suspended')audioCtx.resume();
- const master=audioCtx.createGain();master.gain.value=.24;master.connect(audioCtx.destination);audioNodes.push(master);
- // generated underwater ambience: filtered noise, slow sub-bass swell and sparse bubble tones; no external copyrighted audio.
- const buffer=audioCtx.createBuffer(1,audioCtx.sampleRate*3,audioCtx.sampleRate),data=buffer.getChannelData(0);for(let i=0;i<data.length;i++)data[i]=(Math.random()*2-1)*.32;
- const noise=audioCtx.createBufferSource();noise.buffer=buffer;noise.loop=true;const low=audioCtx.createBiquadFilter();low.type='lowpass';low.frequency.value=420;const ng=audioCtx.createGain();ng.gain.value=.16;noise.connect(low).connect(ng).connect(master);noise.start();audioNodes.push(noise);
- const osc=audioCtx.createOscillator(),og=audioCtx.createGain(),filter=audioCtx.createBiquadFilter();osc.type='sine';osc.frequency.value=54;filter.type='lowpass';filter.frequency.value=110;og.gain.value=.12;osc.connect(filter).connect(og).connect(master);osc.start();audioNodes.push(osc);
- const lfo=audioCtx.createOscillator(),lg=audioCtx.createGain();lfo.frequency.value=.09;lg.gain.value=24;lfo.connect(lg).connect(osc.frequency);lfo.start();audioNodes.push(lfo);
- // Soft original ambient chord bed (A2-E3-A3), slowly breathing under the underwater texture.
- [110,164.81,220].forEach((hz,i)=>{const pad=audioCtx.createOscillator(),gain=audioCtx.createGain(),lp=audioCtx.createBiquadFilter();pad.type='sine';pad.frequency.value=hz;lp.type='lowpass';lp.frequency.value=360;gain.gain.value=[.018,.012,.009][i];pad.connect(lp).connect(gain).connect(master);pad.start();audioNodes.push(pad)});
- audioOn=true;$('audioToggle').textContent='♫ 环境声/音乐：关闭';toast('水下环境声已开启');
+ const master=audioCtx.createGain();master.gain.value=.30;master.connect(audioCtx.destination);audioNodes.push(master);
+ // Original layered soundscape: distant ocean wash, slow harmonic pad, low pressure drone and occasional bubbles.
+ const buffer=audioCtx.createBuffer(1,audioCtx.sampleRate*5,audioCtx.sampleRate),data=buffer.getChannelData(0);let last=0;for(let i=0;i<data.length;i++){last=last*.985+(Math.random()*2-1)*.045;data[i]=last}
+ const noise=audioCtx.createBufferSource();noise.buffer=buffer;noise.loop=true;const low=audioCtx.createBiquadFilter();low.type='lowpass';low.frequency.value=560;const ng=audioCtx.createGain();ng.gain.value=.34;noise.connect(low).connect(ng).connect(master);noise.start();audioNodes.push(noise);
+ const swell=audioCtx.createOscillator(),sg=audioCtx.createGain(),sf=audioCtx.createBiquadFilter();swell.type='sine';swell.frequency.value=43;sf.type='lowpass';sf.frequency.value=95;sg.gain.value=.095;swell.connect(sf).connect(sg).connect(master);swell.start();audioNodes.push(swell);
+ const lfo=audioCtx.createOscillator(),lg=audioCtx.createGain();lfo.frequency.value=.045;lg.gain.value=17;lfo.connect(lg).connect(swell.frequency);lfo.start();audioNodes.push(lfo);
+ // Slow, suspended chord with a gentle descending fifth, not a repetitive single drone.
+ [73.42,110,146.83,164.81].forEach((hz,i)=>{const pad=audioCtx.createOscillator(),gain=audioCtx.createGain(),lp=audioCtx.createBiquadFilter();pad.type=i===3?'triangle':'sine';pad.frequency.value=hz;lp.type='lowpass';lp.frequency.value=240;gain.gain.value=[.025,.018,.012,.008][i];pad.connect(lp).connect(gain).connect(master);pad.start();audioNodes.push(pad)});
+ // Slow amplitude breathing on the water bed.
+ const breath=audioCtx.createOscillator(),breathGain=audioCtx.createGain();breath.frequency.value=.075;breathGain.gain.value=.055;breath.connect(breathGain).connect(ng.gain);breath.start();audioNodes.push(breath);
+ audioOn=true;$('audioToggle').textContent='♫ 海洋声景：关闭';toast('海洋声景已开启');
 }
-function stopAmbient(){audioNodes.forEach(n=>{try{n.stop?.()}catch(e){}});audioNodes=[];audioOn=false;$('audioToggle').textContent='♫ 环境声/音乐：开启'}
+function stopAmbient(){audioNodes.forEach(n=>{try{n.stop?.()}catch(e){}});descentCueNodes.forEach(n=>{try{n.stop?.()}catch(e){}});audioNodes=[];descentCueNodes=[];audioOn=false;$('audioToggle').textContent='♫ 海洋声景：开启'}
 $('audioToggle').onclick=()=>audioOn?stopAmbient():startAmbient();
 
 setup();bindJoystick();
