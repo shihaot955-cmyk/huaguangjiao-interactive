@@ -23,9 +23,54 @@
 #depthPanel{justify-content:flex-start;align-items:stretch;padding:2vh 2vw;background:linear-gradient(90deg,rgba(2,13,21,.56) 0%,rgba(2,13,21,.18) 42%,rgba(2,13,21,0) 72%);backdrop-filter:none!important}
 #depthPanel .sheet{width:min(420px,42vw);max-height:96vh;align-self:center;margin:0;background:linear-gradient(145deg,rgba(7,30,43,.88),rgba(4,19,30,.78));backdrop-filter:none;box-shadow:0 18px 65px #0005}
 #depthPanel .depthbar{max-width:100%}#depthPanel .depthbar button{font-size:10px;padding:7px 8px}
-#orientation{display:none;position:absolute;inset:0;z-index:20;background:#061a25;align-items:center;justify-content:center;text-align:center;padding:30px}
+#runtimeError{display:none;position:fixed;inset:0;z-index:30;align-items:center;justify-content:center;padding:28px;background:#061a25;color:#e8eee8;text-align:left}#runtimeError .inner{max-width:560px;border:1px solid #d1b27b66;padding:24px;background:#0b2735}#runtimeError h2{margin-top:0}#runtimeError p{font-size:13px;line-height:1.8}#orientation{display:none;position:absolute;inset:0;z-index:20;background:#061a25;align-items:center;justify-content:center;text-align:center;padding:30px}
 @media(orientation:portrait) and (max-width:900px){#orientation{display:flex}#app{visibility:hidden}}
 @media(max-width:680px){#depthPanel{padding:10px;align-items:flex-start}#depthPanel .sheet{width:min(390px,88vw);max-height:88vh;margin-top:2vh;padding:16px}#audioToggle{right:10px;top:119px}#pickupTray{right:8px;top:164px;width:132px;max-height:35vh;padding:6px}.pickup-chip{font-size:9px}.pickup-chip canvas{width:34px;height:28px}.two{grid-template-columns:1fr}.sheet{padding:20px}.stats{font-size:8px}.brand{left:10px;top:10px}.progress{width:125px}#mission{left:10px;top:76px;max-width:185px;padding:8px 10px}#mission strong{font-size:10px}#scan{right:10px;top:75px;padding:9px}#use{right:10px;bottom:16px;min-width:88px;padding:10px}#lookHelp{right:108px;bottom:24px;font-size:9px}#joystick{left:10px;bottom:12px;width:96px;height:96px}#stick{left:27px;top:27px}#vertical{left:114px;bottom:19px}#vertical button{width:32px;height:32px}#restore{grid-template-columns:1fr}.restoreStage{min-height:250px}.vesselView{min-height:210px}.vesselView canvas{height:210px}.archiveList{grid-template-columns:1fr}}
+
+/* UI ART DIRECTION / V2 — archival instrument panel, restrained brass and sea-glass */
+:root{--ink:#edf2ed;--muted:#a9c0bd;--gold:#d7bd8c;--panel:rgba(5,24,35,.76);--line:rgba(210,229,220,.20);--cyan:#9bd8d2;--sea-glass:#b8d7ce}
+html,body{font-family:Inter,"Aptos","PingFang SC","Microsoft YaHei",sans-serif;letter-spacing:.012em}
+button{border-radius:2px;border-color:rgba(210,229,220,.24);background:linear-gradient(145deg,rgba(13,48,62,.94),rgba(5,27,40,.94));box-shadow:0 5px 18px #00101855;transition:background .2s,border-color .2s,transform .16s,box-shadow .2s}
+button:hover{border-color:rgba(215,189,140,.7);background:linear-gradient(145deg,rgba(26,69,80,.96),rgba(7,34,47,.96));box-shadow:0 7px 22px #00101888}
+button.primary{background:linear-gradient(135deg,#e7e1cf,#c6d2c7);color:#173543;border-color:#f3edda;box-shadow:0 5px 20px #0004}
+#shade{background:linear-gradient(180deg,rgba(1,13,21,.66),transparent 19%,transparent 70%,rgba(1,13,21,.56)),radial-gradient(ellipse at 50% 45%,transparent 35%,rgba(2,16,24,.22) 100%)}
+.hudbox{background:linear-gradient(145deg,rgba(4,25,37,.78),rgba(5,28,39,.55));border:1px solid rgba(201,225,216,.22);box-shadow:0 10px 35px #00101845,inset 0 1px #ffffff0b;backdrop-filter:blur(14px) saturate(115%)}
+.brand{min-width:220px;border-left:2px solid var(--gold);padding:11px 15px 12px}
+.eyebrow{font-size:9px;letter-spacing:.24em;color:#c4d2cb}
+.chapter{font-size:11px;letter-spacing:.16em;color:#e3e9e2}
+.progress{height:3px;background:#dce9e21c}.progress i{background:linear-gradient(90deg,#9bcac1,#e0c99d);box-shadow:0 0 10px #b4d6c788}
+#mission{border-left:2px solid #d4b77e;max-width:280px}
+#mission .label{letter-spacing:.22em}
+.stats{padding:10px 14px;background:linear-gradient(145deg,rgba(4,25,37,.7),rgba(5,28,39,.48));border:1px solid #d7e5dc22;box-shadow:0 8px 28px #00101840}
+#scan,#audioToggle{border-color:#d8c49b66;color:#e8e0ca}
+#scan{background:linear-gradient(135deg,#b6cfc5,#e5ddc9);color:#173744;font-weight:600;letter-spacing:.08em}
+#pickupTray{border:1px solid #d7c69a66;background:linear-gradient(155deg,rgba(7,34,47,.94),rgba(4,20,30,.91));box-shadow:0 18px 48px #0007}
+#pickupTray h4{letter-spacing:.18em}
+#joystick{border:1px solid #d5e4dc77;background:radial-gradient(circle at 40% 35%,rgba(40,94,103,.45),rgba(4,25,36,.78));box-shadow:0 12px 35px #0007,inset 0 0 26px #a8d4d222}
+#stick{background:linear-gradient(145deg,#f0eadb,#aebeb7);box-shadow:0 3px 16px #0009,0 0 0 4px #d5e4dc12}
+#vertical button{border-radius:50%;background:#082b3be8;border-color:#d6e3d655}
+#use{background:linear-gradient(135deg,#e5dfcd,#c5d2c8);color:#173744;border:1px solid #f1ead8;font-weight:600;letter-spacing:.06em;box-shadow:0 8px 26px #0006}
+#toast,#hint{border:1px solid #d4bf8c66;background:rgba(5,27,39,.94);box-shadow:0 12px 35px #0006;backdrop-filter:blur(12px);letter-spacing:.04em}
+.overlay{background:rgba(1,12,19,.72);backdrop-filter:blur(12px) saturate(110%)}
+.sheet{background:linear-gradient(145deg,rgba(12,43,56,.985),rgba(4,20,31,.99));border:1px solid rgba(218,197,151,.38);box-shadow:0 32px 110px #000b,inset 0 1px #ffffff0a;position:relative}
+.sheet:before{content:"";position:absolute;left:0;top:0;width:72px;height:2px;background:linear-gradient(90deg,var(--gold),transparent)}
+.kicker{letter-spacing:.24em;color:#dec695}
+h1{letter-spacing:.1em;text-shadow:0 8px 30px #0006}
+p{color:#c8d7d2}
+.fact b{color:#e4d1a7}.fact span{color:#c0d0ca}
+.card,.archiveItem{background:linear-gradient(145deg,#ffffff0b,#ffffff04);border-color:#d7e5dc25}
+.depthbar button.active{background:linear-gradient(135deg,#d9c79f33,#8eb9b033);box-shadow:inset 0 0 0 1px #d7c28d44}
+#restore .restoreStage,.vesselView{background:radial-gradient(ellipse at 50% 45%,#4a7480 0%,#153b4c 48%,#071e2d 100%);border-color:#d5c69a55}
+.slot{border-color:#d6c39488;background:#ffffff05}
+.slot.done{background:#83bba02a;border-color:#a8d4bc}
+#depthPanel .sheet{border-color:#d4c49a55;background:linear-gradient(145deg,rgba(8,35,48,.94),rgba(4,20,31,.88))}
+@media(max-width:680px){
+ .brand{min-width:0;padding:8px 10px}.eyebrow{font-size:8px}.chapter{font-size:9px}
+ #mission{max-width:190px}
+ #joystick{box-shadow:0 8px 24px #0008,inset 0 0 18px #a8d4d222}
+ .overlay{padding:9px}.sheet{max-height:94vh}
+}
+
 </style>
 </head>
 <body>
@@ -60,6 +105,7 @@
 <div class="overlay hidden" id="archivePanel"><div class="sheet" id="archiveContent"></div></div>
 <div class="overlay hidden" id="end"><div class="sheet"><div class="kicker">FIELD RECORD / ARCHIVED</div><h2>调查记录已归档</h2><p>你已完成海域观察、沉船调查、器物发现与数字修复。船体结构和船载器物共同构成理解南宋海上交通、造船技术与贸易网络的实物证据。</p><div class="meta"><span>DISCOVERED: <b id="endCount">00</b></span><span>RESTORED: 01</span><span>STATUS: COMPLETE</span></div><div class="actions"><button class="primary" id="restart">重新体验</button><button id="viewArchive">查看档案</button></div></div></div>
 <div id="orientation"><div><div class="kicker">ROTATE DEVICE</div><h2>请横向持握手机</h2><p>本体验采用横屏操控，请将设备旋转至横向。</p></div></div>
+<div id="runtimeError"><div class="inner"><div class="kicker">SYSTEM / INITIALIZATION ERROR</div><h2>场景未能启动</h2><p id="runtimeErrorText">请检查浏览器是否支持 WebGL，并确认网络可以加载 Three.js 模块。</p><p class="small">如果你通过 GitHub Pages 访问，请刷新页面；若仍失败，请把此提示和浏览器型号反馈给开发者。</p></div></div>
 </div>
 <script type="module">
 import * as THREE from 'https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js';
@@ -92,6 +138,100 @@ function makeMat(color,rough=.9,metal=0){return new THREE.MeshStandardMaterial({
 function makeCoral(parent,x,y,z,scale=1,color=0x8e9b83){
  const group=new THREE.Group();group.position.set(x,y,z);group.scale.setScalar(scale);parent.add(group);
  const mat=makeMat(color);for(let i=0;i<5;i++){const h=.35+Math.random()*.65;const geo=new THREE.CylinderGeometry(.035,.09,h,6);const m=new THREE.Mesh(geo,mat);m.position.set((Math.random()-.5)*.35,h/2, (Math.random()-.5)*.3);m.rotation.z=(Math.random()-.5)*.65;group.add(m);const tip=new THREE.Mesh(new THREE.SphereGeometry(.07,6,5),mat);tip.position.copy(m.position);tip.position.y+=h/2;group.add(tip)}
+}
+
+function reefHeight(x,z){return -3.48 + .16*Math.sin(x*.24)*Math.cos(z*.19) + .07*Math.sin((x+z)*.53)}
+function makeReefRock(parent,x,z,scale=1,seed=0){
+ const geo=new THREE.IcosahedronGeometry(1,2),pos=geo.attributes.position;
+ for(let i=0;i<pos.count;i++){const v=new THREE.Vector3().fromBufferAttribute(pos,i);const n=1+.10*Math.sin(v.x*8+seed)*Math.cos(v.y*7-seed)+.055*Math.sin(v.z*13+seed*2);pos.setXYZ(i,v.x*n,v.y*n,v.z*n)}
+ geo.computeVertexNormals();
+ const mats=[0x657d78,0x78877a,0x928f79,0x536d6d];
+ const mesh=new THREE.Mesh(geo,makeMat(mats[seed%4],1));mesh.position.set(x,reefHeight(x,z)+.18*scale,z);mesh.scale.set(scale*(.8+Math.random()*.35),scale*(.42+Math.random()*.2),scale*(.75+Math.random()*.3));mesh.rotation.set(Math.random()*.25,Math.random()*Math.PI,Math.random()*.18);mesh.castShadow=true;mesh.receiveShadow=true;parent.add(mesh);return mesh;
+}
+function makeBranchCoral(parent,x,z,scale=1,color=0x8d9c83,seed=0){
+ const group=new THREE.Group();group.position.set(x,reefHeight(x,z)+.06,z);group.scale.setScalar(scale);parent.add(group);
+ const mat=makeMat(color,.92);
+ function branch(start,dir,length,radius,depth){
+   const end=start.clone().add(dir.clone().multiplyScalar(length));
+   const mid=start.clone().lerp(end,.5);
+   const mesh=new THREE.Mesh(new THREE.CylinderGeometry(radius*.58,radius,length,7,1),mat);
+   mesh.position.copy(mid);mesh.quaternion.setFromUnitVectors(new THREE.Vector3(0,1,0),dir.clone().normalize());mesh.castShadow=true;group.add(mesh);
+   if(depth>0){
+     const base=dir.clone().normalize();
+     for(let k=0;k<2;k++){const side=new THREE.Vector3((k?1:-1)*(.42+Math.random()*.25),.58+Math.random()*.24,(Math.random()-.5)*.45).normalize();branch(end,base.clone().lerp(side,.72).normalize(),length*(.58+Math.random()*.12),radius*.66,depth-1)}
+   }else{
+     const tip=new THREE.Mesh(new THREE.SphereGeometry(radius*1.15,7,6),mat);tip.position.copy(end);group.add(tip);
+   }
+ }
+ branch(new THREE.Vector3(0,0,0),new THREE.Vector3(0,1,0),.8,.075,2);
+ return group;
+}
+function makeLeaf(parent,origin,angle,height,width,material){
+ const shape=new THREE.Shape();shape.moveTo(-width*.5,0);shape.quadraticCurveTo(-width*.52,height*.42,0,height);shape.quadraticCurveTo(width*.52,height*.42,width*.5,0);shape.closePath();
+ const geo=new THREE.ShapeGeometry(shape,8);const mesh=new THREE.Mesh(geo,material);mesh.position.copy(origin);mesh.rotation.y=angle;mesh.rotation.x=-.10+Math.random()*.2;mesh.rotation.z=(Math.random()-.5)*.16;mesh.material.side=THREE.DoubleSide;mesh.castShadow=true;parent.add(mesh);return mesh;
+}
+function makeSeagrassPatch(parent,x,z,scale=1,seed=0){
+ const group=new THREE.Group();group.position.set(x,reefHeight(x,z)+.02,z);group.scale.setScalar(scale);parent.add(group);
+ const greens=[0x617f70,0x78917b,0x8a9a78,0x557b78];
+ for(let i=0;i<9;i++){
+   const a=Math.random()*Math.PI*2,r=Math.random()*.34;
+   const mat=makeMat(greens[(seed+i)%greens.length],.88);
+   const h=.45+Math.random()*.85,w=.075+Math.random()*.055;
+   makeLeaf(group,new THREE.Vector3(Math.cos(a)*r,0,Math.sin(a)*r),a+(Math.random()-.5)*.35,h,w,mat);
+ }
+ return group;
+}
+function makeSponge(parent,x,z,scale=1){
+ const group=new THREE.Group();group.position.set(x,reefHeight(x,z)+.03,z);group.scale.setScalar(scale);parent.add(group);
+ const mat=makeMat(0x9c8d70,.94);
+ for(let i=0;i<3;i++){const h=.18+Math.random()*.22;const m=new THREE.Mesh(new THREE.CylinderGeometry(.10,.14,h,9),mat);m.position.set((Math.random()-.5)*.2,h*.5,(Math.random()-.5)*.2);group.add(m);
+   const rim=new THREE.Mesh(new THREE.TorusGeometry(.085,.018,5,12),makeMat(0x5d6558));rim.rotation.x=Math.PI/2;rim.position.copy(m.position);rim.position.y+=h*.5;group.add(rim)}
+}
+function buildV3ReefEnvironment(){
+ const env=new THREE.Group();env.name='HGI_ENV_V3_REEF_ASSEMBLY';scene.add(env);
+ // A triangulated, low-relief seabed. Height is intentionally restrained so the wreck remains readable.
+ const terrainGeo=new THREE.PlaneGeometry(58,50,48,42),arr=terrainGeo.attributes.position;
+ for(let i=0;i<arr.count;i++){const x=arr.getX(i),z=-arr.getY(i);arr.setZ(i,reefHeight(x,z)+3.48)}
+ terrainGeo.computeVertexNormals();
+ const terrain=new THREE.Mesh(terrainGeo,new THREE.MeshStandardMaterial({color:0x8e927e,roughness:1,metalness:0}));terrain.rotation.x=-Math.PI/2;terrain.position.y=-3.48;terrain.receiveShadow=true;env.add(terrain);
+ // Soft sand patches sit just above the terrain; no hard-edged floating plane.
+ const sandMat=new THREE.MeshStandardMaterial({color:0xb1aa8d,roughness:1,transparent:true,opacity:.13,depthWrite:false});
+ const sand=new THREE.Mesh(new THREE.PlaneGeometry(54,46),sandMat);sand.rotation.x=-Math.PI/2;sand.position.y=-3.43;env.add(sand);
+ // Keep a clear archaeology corridor around the hull and the player's approach line.
+ const clear=(x,z)=>Math.abs(x)<5.8 && z>-18.5 && z<2.5;
+ let placed=0,attempt=0;
+ while(placed<26 && attempt++<400){
+   const x=(Math.random()-.5)*46,z=(Math.random()-.5)*39;
+   if(clear(x,z)||Math.abs(x)<7&&z>1&&z<9)continue;
+   makeReefRock(env,x,z,.55+Math.random()*1.15,placed);placed++;
+ }
+ // Coral colonies are sparse, branching and peripheral; colors stay muted under water attenuation.
+ for(let i=0;i<9;i++){
+   let x,z,tries=0;do{x=(Math.random()-.5)*42;z=(Math.random()-.5)*34;tries++}while((clear(x,z)||Math.abs(x)<7&&z>0&&z<9)&&tries<80);
+   makeBranchCoral(env,x,z,.7+Math.random()*.65,[0x8e9c83,0x718d86,0xa49a7e][i%3],i);
+ }
+ // Separate seagrass meadows and broad algae blades, with gaps between patches.
+ for(let i=0;i<10;i++){
+   let x,z,tries=0;do{x=(Math.random()-.5)*42;z=(Math.random()-.5)*34;tries++}while((clear(x,z)||Math.abs(x)<7&&z>0&&z<9)&&tries<80);
+   makeSeagrassPatch(env,x,z,.72+Math.random()*.55,i);
+ }
+ const algaeMat=makeMat(0x557d78,.86);
+ for(let i=0;i<5;i++){
+   const x=(Math.random()-.5)*42,z=(Math.random()-.5)*34;if(clear(x,z))continue;
+   const g=new THREE.Group();g.position.set(x,reefHeight(x,z)+.02,z);env.add(g);
+   for(let j=0;j<5;j++){const a=j*Math.PI*2/5;makeLeaf(g,new THREE.Vector3(Math.cos(a)*.12,0,Math.sin(a)*.12),a,.75+Math.random()*.55,.22,algaeMat)}
+ }
+ // Small rubble and sponge-like attached forms remain low to the ground.
+ for(let i=0;i<58;i++){
+   const x=(Math.random()-.5)*46,z=(Math.random()-.5)*39;if(clear(x,z))continue;
+   const s=.07+Math.random()*.18;
+   const piece=new THREE.Mesh(new THREE.DodecahedronGeometry(s,0),makeMat(i%3?0x8b8a76:0x657b72,1));
+   piece.position.set(x,reefHeight(x,z)+s*.35,z);piece.rotation.set(Math.random(),Math.random(),Math.random());env.add(piece);
+   if(i%8===0)makeSponge(env,x+.18,z+.12,.65+Math.random()*.5);
+ }
+ // Metadata is explicit: regional ecological reference and procedural illustration, not a site census.
+ env.userData.assetSet='HGI-ENV-V3 web adaptation';
+ env.userData.status='procedural teaching reconstruction; not measured site ecology';
 }
 function makeCeramicTexture(kind){
  const c=document.createElement('canvas');c.width=512;c.height=512;const g=c.getContext('2d');
@@ -214,7 +354,7 @@ function makeShardMesh(kind,index,pos){
  const mesh=new THREE.Mesh(geo,mat);mesh.position.set(...pos);mesh.rotation.x=-Math.PI/2+(Math.random()-.5)*.18;mesh.rotation.z=(index-1.5)*.38;mesh.castShadow=true;mesh.receiveShadow=true;return mesh;
 }
 function setup(){
- renderer=new THREE.WebGLRenderer({canvas,antialias:true,alpha:false});renderer.setPixelRatio(Math.min(devicePixelRatio,1.6));renderer.setSize(innerWidth,innerHeight);renderer.outputColorSpace=THREE.SRGBColorSpace;renderer.toneMapping=THREE.ACESFilmicToneMapping;renderer.toneMappingExposure=1.1;
+ renderer=new THREE.WebGLRenderer({canvas,antialias:true,alpha:false});renderer.setPixelRatio(Math.min(devicePixelRatio,1.35));renderer.setSize(innerWidth,innerHeight);renderer.outputColorSpace=THREE.SRGBColorSpace;renderer.toneMapping=THREE.ACESFilmicToneMapping;renderer.toneMappingExposure=1.1;
  scene=new THREE.Scene();scene.background=new THREE.Color(0x0a4055);scene.fog=new THREE.FogExp2(0x0a4055,.035);
  camera=new THREE.PerspectiveCamera(72,innerWidth/innerHeight,.1,180);camera.position.set(0,2.2,9);
  // Camera-mounted diver lamp: the spotlight and soft cone always follow the exact viewing direction.
@@ -228,11 +368,8 @@ function setup(){
  const particlePositions=new Float32Array(540*3);for(let i=0;i<540;i++){particlePositions[i*3]=(Math.random()-.5)*34;particlePositions[i*3+1]=-2.8+Math.random()*7;particlePositions[i*3+2]=(Math.random()-.5)*36}
  const particleGeometry=new THREE.BufferGeometry();particleGeometry.setAttribute('position',new THREE.BufferAttribute(particlePositions,3));
  const particles=new THREE.Points(particleGeometry,new THREE.PointsMaterial({color:0xc7e6df,size:.035,transparent:true,opacity:.55,sizeAttenuation:true}));particles.name='waterParticles';scene.add(particles);
- const seabed=new THREE.Mesh(new THREE.PlaneGeometry(100,100,1,1),makeMat(0x7e806a));seabed.rotation.x=-Math.PI/2;seabed.position.y=-3.4;scene.add(seabed);
- const sand=new THREE.Mesh(new THREE.PlaneGeometry(80,80),new THREE.MeshStandardMaterial({color:0x9a9a80,roughness:1,transparent:true,opacity:.28}));sand.rotation.x=-Math.PI/2;sand.position.y=-3.38;scene.add(sand);
- for(let i=0;i<90;i++){const rock=new THREE.Mesh(new THREE.DodecahedronGeometry(.2+Math.random()*.5,0),makeMat(i%3?0x687c70:0x9c9b7a));rock.position.set((Math.random()-.5)*34,-3.25,(Math.random()-.5)*32);rock.scale.y=.45;scene.add(rock)}
- for(let i=0;i<32;i++)makeCoral(scene,(Math.random()-.5)*30,-3.2,(Math.random()-.5)*28,.5+Math.random()*1.4,[0x8c9a7b,0x607c78,0xa69a78][i%3]);
- for(let i=0;i<28;i++){const f=makeFish(scene,(Math.random()-.5)*25,-1.8+Math.random()*3,-4-Math.random()*24,[0xa9c9c1,0x9d9a70,0x789c9b][i%3]);f.userData.phase=Math.random()*6.28;f.userData.baseX=f.position.x;f.userData.baseZ=f.position.z}
+ buildV3ReefEnvironment();
+ for(let i=0;i<18;i++){const f=makeFish(scene,(Math.random()-.5)*23,-1.65+Math.random()*2.4,-4-Math.random()*23,[0xa9c9c1,0x9d9a70,0x789c9b][i%3]);f.userData.phase=Math.random()*6.28;f.userData.baseX=f.position.x;f.userData.baseZ=f.position.z}
  buildDepthWorlds();depthGroups.forEach((g,n)=>g.visible=n===1);
  makeHull();
  // Complete ceramic forms are not arranged upright like display cases: they lie at irregular angles,
@@ -275,7 +412,7 @@ function addTarget(id,label,obj,type){
  stem.position.y=-.38;marker.add(stem);scene.add(marker);
  marker.visible=false;targets.push({id,label,obj,type,marker,done:false});
 }
-function onResize(){if(!renderer)return;camera.aspect=innerWidth/innerHeight;camera.updateProjectionMatrix();renderer.setSize(innerWidth,innerHeight);renderer.setPixelRatio(Math.min(devicePixelRatio,1.6))}
+function onResize(){if(!renderer)return;camera.aspect=innerWidth/innerHeight;camera.updateProjectionMatrix();renderer.setSize(innerWidth,innerHeight);renderer.setPixelRatio(Math.min(devicePixelRatio,1.35))}
 function setLook(){const dir=new THREE.Vector3(Math.sin(yaw)*Math.cos(pitch),Math.sin(pitch),-Math.cos(yaw)*Math.cos(pitch));camera.lookAt(camera.position.clone().add(dir))}
 function updateHud(){const depth=Math.max(0,Math.round(player.y<0?Math.abs(player.y)*3:0));$('depth').textContent='DEPTH '+String(depth).padStart(2,'0')+' m';$('oxygen').textContent='O₂ '+Math.round(oxygen)+'%';$('heading').textContent='HEADING '+String((Math.round(yaw*180/Math.PI)+360)%360).padStart(3,'0')+'°';$('collected').textContent='SHARDS '+String(inventory.length).padStart(2,'0')+' / 12'}
 function animate(){
@@ -440,7 +577,46 @@ function startAmbient(){
 function stopAmbient(){audioNodes.forEach(n=>{try{n.stop?.()}catch(e){}});descentCueNodes.forEach(n=>{try{n.stop?.()}catch(e){}});audioNodes=[];descentCueNodes=[];audioOn=false;$('audioToggle').textContent='♫ 海洋声景：开启'}
 $('audioToggle').onclick=()=>audioOn?stopAmbient():startAmbient();
 
-setup();bindJoystick();
+try{
+  setup();
+  bindJoystick();
+}catch(error){
+  console.error('[Huaguangjiao] initialization failed:',error);
+  const panel=document.getElementById('runtimeError');
+  const message=document.getElementById('runtimeErrorText');
+  if(message)message.textContent='初始化失败：'+(error&&error.message?error.message:'未知错误')+'。请确认浏览器支持 WebGL 及 Three.js CDN 可访问。';
+  if(panel)panel.style.display='flex';
+}
 })();
+</script>
+<script>
+/* GitHub Pages uses a project subpath; relative registration keeps the worker in that scope. */
+window.addEventListener('error',function(event){
+  if(!event||!event.message)return;
+  console.error('[Huaguangjiao] page error:',event.message);
+});
+window.addEventListener('unhandledrejection',function(event){
+  console.error('[Huaguangjiao] unhandled promise rejection:',event.reason);
+});
+if('serviceWorker' in navigator && location.protocol.startsWith('http')){
+  window.addEventListener('load',function(){
+    navigator.serviceWorker.register('./sw.js',{scope:'./'})
+      .then(function(reg){console.info('[Huaguangjiao] service worker ready:',reg.scope);})
+      .catch(function(err){console.warn('[Huaguangjiao] service worker registration failed:',err);});
+  });
+}
+const gameCanvas=document.getElementById('world');
+if(gameCanvas){
+  gameCanvas.addEventListener('webglcontextlost',function(event){
+    event.preventDefault();
+    const panel=document.getElementById('runtimeError');
+    const message=document.getElementById('runtimeErrorText');
+    if(message)message.textContent='图形设备暂时丢失了 WebGL 上下文。请关闭其他占用显卡的页面后刷新体验。';
+    if(panel)panel.style.display='flex';
+  },false);
+}
+document.addEventListener('visibilitychange',function(){
+  if(document.hidden)console.info('[Huaguangjiao] experience paused in background');
+});
 </script>
 </body></html>
