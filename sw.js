@@ -1,4 +1,4 @@
-const CACHE = 'huaguangjiao-webgl-v4';
+const CACHE = 'huaguangjiao-webgl-v5';
 const CORE = ['./', './index.html', './README.md', './qr-generator.html'];
 
 self.addEventListener('install', event => {

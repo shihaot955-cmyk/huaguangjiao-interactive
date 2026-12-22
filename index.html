@@ -12,17 +12,17 @@
 #shade{position:absolute;inset:0;pointer-events:none;background:linear-gradient(180deg,rgba(2,14,23,.5),transparent 23%,transparent 72%,rgba(2,14,23,.48));z-index:1}
 #hud{position:absolute;inset:0;z-index:3;pointer-events:none}.hudbox{position:absolute;background:rgba(4,23,34,.58);border:1px solid rgba(220,231,222,.16);backdrop-filter:blur(10px);padding:10px 13px;pointer-events:auto}.brand{left:18px;top:16px}.eyebrow{font:10px ui-monospace,monospace;letter-spacing:.18em;color:#b9c8c3}.chapter{font:12px ui-monospace,monospace;letter-spacing:.1em;margin-top:5px}.progress{width:180px;height:2px;background:#ffffff30;margin-top:9px}.progress i{display:block;width:0;height:100%;background:var(--gold);transition:width .3s}
 #mission{left:18px;top:88px;max-width:260px}.label{font:9px ui-monospace,monospace;letter-spacing:.16em;color:var(--gold);display:block;margin-bottom:5px}#mission strong{font-size:12px;font-weight:500;line-height:1.5}.stats{right:18px;top:16px;text-align:right;font:10px ui-monospace,monospace;color:#d2dfd9;line-height:1.8}
-#scan{position:absolute;right:18px;top:84px;pointer-events:auto}#use{position:absolute;right:18px;bottom:26px;min-width:108px;pointer-events:auto}#lookHelp{position:absolute;right:140px;bottom:34px;font-size:10px;color:#d5e2dfaa}
+#scan{position:absolute;right:18px;top:84px;pointer-events:auto}#audioToggle{position:absolute;right:18px;top:132px;pointer-events:auto;font-size:11px;padding:8px 11px}#pickupTray{position:absolute;right:14px;top:180px;width:170px;max-height:42vh;overflow:auto;pointer-events:auto;background:rgba(4,23,34,.78);border:1px solid rgba(220,231,222,.2);backdrop-filter:blur(9px);padding:9px;display:none}#pickupTray.show{display:block}#pickupTray h4{margin:0 0 8px;font-size:10px;letter-spacing:.12em;color:#d1b27b}#pickupItems{display:grid;gap:7px}.pickup-chip{display:flex;align-items:center;gap:8px;padding:6px;background:#d8d5c8;color:#183442;border:1px solid #fff;font-size:10px;touch-action:none}.pickup-chip canvas{width:42px;height:34px;background:#b8c0b6;flex:none}.pickup-chip.used{opacity:.35}#scan{z-index:4}#use{position:absolute;right:18px;bottom:26px;min-width:108px;pointer-events:auto}#lookHelp{position:absolute;right:140px;bottom:34px;font-size:10px;color:#d5e2dfaa}
 #joystick{position:absolute;left:22px;bottom:22px;width:116px;height:116px;border-radius:50%;border:1px solid #d5e2df66;background:rgba(8,35,48,.55);backdrop-filter:blur(7px);pointer-events:auto;touch-action:none;box-shadow:0 10px 32px #0005,inset 0 0 22px #a8d4d222}
 #stick{position:absolute;left:36px;top:36px;width:42px;height:42px;border-radius:50%;background:linear-gradient(145deg,#f0eadb,#aebeb7);border:1px solid #fff;box-shadow:0 3px 16px #0008}
 #vertical{position:absolute;left:150px;bottom:34px;display:flex;flex-direction:column;gap:6px;pointer-events:auto}#vertical button{width:38px;height:38px;padding:0;font-size:16px}
 #toast{position:absolute;left:50%;bottom:18px;transform:translateX(-50%);padding:10px 15px;background:#082637ed;border:1px solid var(--line);font-size:12px;opacity:0;transition:opacity .2s;z-index:12;pointer-events:none;white-space:nowrap}#toast.show{opacity:1}
 #hint{position:absolute;top:22%;left:50%;transform:translateX(-50%);background:#071d2bd9;border:1px solid var(--line);padding:10px 15px;font-size:12px;opacity:0;transition:opacity .25s;white-space:nowrap}#hint.show{opacity:1}
 .overlay{position:absolute;inset:0;z-index:8;display:flex;align-items:center;justify-content:center;padding:18px;background:rgba(2,13,21,.62);backdrop-filter:blur(9px)}.sheet{width:min(760px,95vw);max-height:91vh;overflow:auto;background:linear-gradient(145deg,rgba(14,43,56,.98),rgba(5,22,33,.98));border:1px solid rgba(220,203,165,.34);padding:clamp(20px,4vw,38px);box-shadow:0 30px 100px #0009}.kicker{font:10px ui-monospace,monospace;letter-spacing:.2em;color:var(--gold)}h1,h2,h3{font-family:"Songti SC",STSong,serif;font-weight:400;margin:12px 0}h1{font-size:clamp(36px,6vw,66px);line-height:1.1;letter-spacing:.07em}h2{font-size:clamp(26px,4vw,38px)}h3{font-size:22px}p{font-size:13px;line-height:1.85;color:#c2d0ce}.rule{height:1px;background:linear-gradient(90deg,var(--gold),transparent);margin:18px 0}.meta{display:flex;gap:16px;flex-wrap:wrap;font:9px ui-monospace,monospace;letter-spacing:.12em;color:#9fb5b4}.actions{display:flex;gap:9px;flex-wrap:wrap;margin-top:18px}.fact{border-top:1px solid var(--line);padding:11px 0}.fact b{display:block;color:#ead9b8;font-size:12px;margin-bottom:4px}.fact span{font-size:12px;line-height:1.7;color:#b8c9c7}.two{display:grid;grid-template-columns:1fr 1fr;gap:18px}.card{border:1px solid var(--line);padding:13px;background:#ffffff08}.card h3{font-size:19px}.small{font-size:10px;color:#9eb2b2;line-height:1.7}.depthbar{display:flex;gap:6px;flex-wrap:wrap;margin:15px 0}.depthbar button{font-size:11px;padding:8px 10px}.depthbar button.active{border-color:var(--gold);color:#f2d6a1;background:#8b6a352e}
-#restore{display:grid;grid-template-columns:minmax(220px,.9fr) 1.1fr;gap:18px;align-items:center;margin-top:14px}.vesselView{min-height:280px;background:radial-gradient(ellipse at center,#416779,#0a2636 72%);border:1px solid var(--line);display:grid;place-items:center;position:relative;overflow:hidden}.vesselView canvas{width:100%;height:280px}.slots{display:grid;gap:8px}.slot{border:1px dashed #d5c49b88;min-height:56px;padding:10px;display:flex;align-items:center;justify-content:space-between;color:#d4ded8;font-size:12px}.slot.done{border-style:solid;border-color:#9dc9b5;background:#5a947b24}.shards{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}.shard{flex:1;min-width:100px;padding:12px 8px;background:#d9d3c5;color:#183442;border:1px solid #fff;font-size:11px;touch-action:manipulation}.shard.selected{outline:2px solid var(--gold);outline-offset:2px}.archiveList{display:grid;grid-template-columns:repeat(2,1fr);gap:9px}.archiveItem{border:1px solid var(--line);padding:12px;background:#ffffff08}.archiveItem b{display:block;font-size:12px;margin-bottom:4px}.archiveItem span{font-size:10px;color:#aebfbd;line-height:1.6}
+#restore{display:grid;grid-template-columns:minmax(220px,.9fr) 1.1fr;gap:18px;align-items:center;margin-top:14px}.vesselView{min-height:280px;background:radial-gradient(ellipse at center,#416779,#0a2636 72%);border:1px solid var(--line);display:grid;place-items:center;position:relative;overflow:hidden}.vesselView canvas{width:100%;height:280px}.slots{display:grid;gap:8px}.slot{border:1px dashed #d5c49b88;min-height:56px;padding:10px;display:flex;align-items:center;justify-content:space-between;color:#d4ded8;font-size:12px}.slot.done{border-style:solid;border-color:#9dc9b5;background:#5a947b24}.shards{display:grid;gap:9px;margin-top:12px}.shard{display:flex;align-items:center;gap:10px;min-width:0;padding:8px;background:#d9d3c5;color:#183442;border:1px solid #fff;font-size:11px;touch-action:none;text-align:left}.shard canvas{width:68px;height:52px;flex:none;background:#aeb8ad}.shard.dragging{opacity:.5;transform:scale(.96)}#restore{grid-template-columns:minmax(250px,1.1fr) minmax(190px,.9fr)}.restoreStage{position:relative;min-height:340px;background:radial-gradient(ellipse at center,#416779,#0a2636 72%);border:1px solid var(--line);overflow:hidden}.restoreStage canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:none}.restoreStage .dropHint{position:absolute;bottom:10px;left:10px;right:10px;text-align:center;font-size:10px;color:#d8e7e3;background:#071d2bbd;padding:7px;pointer-events:none}.referenceShot{margin:8px 0 12px;border:1px solid var(--line);padding:6px;background:#ffffff08}.referenceShot img{width:100%;max-height:118px;object-fit:contain;background:#101d26;display:block}.referenceShot figcaption{font-size:9px;line-height:1.5;color:#aebfbd;margin-top:5px}.shard.selected{outline:2px solid var(--gold);outline-offset:2px}.archiveList{display:grid;grid-template-columns:repeat(2,1fr);gap:9px}.archiveItem{border:1px solid var(--line);padding:12px;background:#ffffff08}.archiveItem b{display:block;font-size:12px;margin-bottom:4px}.archiveItem span{font-size:10px;color:#aebfbd;line-height:1.6}
 #orientation{display:none;position:absolute;inset:0;z-index:20;background:#061a25;align-items:center;justify-content:center;text-align:center;padding:30px}
 @media(orientation:portrait) and (max-width:900px){#orientation{display:flex}#app{visibility:hidden}}
-@media(max-width:680px){.two{grid-template-columns:1fr}.sheet{padding:20px}.stats{font-size:8px}.brand{left:10px;top:10px}.progress{width:125px}#mission{left:10px;top:76px;max-width:185px;padding:8px 10px}#mission strong{font-size:10px}#scan{right:10px;top:75px;padding:9px}#use{right:10px;bottom:16px;min-width:88px;padding:10px}#lookHelp{right:108px;bottom:24px;font-size:9px}#joystick{left:10px;bottom:12px;width:96px;height:96px}#stick{left:27px;top:27px}#vertical{left:114px;bottom:19px}#vertical button{width:32px;height:32px}#restore{grid-template-columns:1fr}.vesselView{min-height:210px}.vesselView canvas{height:210px}.archiveList{grid-template-columns:1fr}}
+@media(max-width:680px){#audioToggle{right:10px;top:119px}#pickupTray{right:8px;top:164px;width:132px;max-height:35vh;padding:6px}.pickup-chip{font-size:9px}.pickup-chip canvas{width:34px;height:28px}.two{grid-template-columns:1fr}.sheet{padding:20px}.stats{font-size:8px}.brand{left:10px;top:10px}.progress{width:125px}#mission{left:10px;top:76px;max-width:185px;padding:8px 10px}#mission strong{font-size:10px}#scan{right:10px;top:75px;padding:9px}#use{right:10px;bottom:16px;min-width:88px;padding:10px}#lookHelp{right:108px;bottom:24px;font-size:9px}#joystick{left:10px;bottom:12px;width:96px;height:96px}#stick{left:27px;top:27px}#vertical{left:114px;bottom:19px}#vertical button{width:32px;height:32px}#restore{grid-template-columns:1fr}.restoreStage{min-height:250px}.vesselView{min-height:210px}.vesselView canvas{height:210px}.archiveList{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -32,7 +32,7 @@
  <div class="hudbox brand"><div class="eyebrow">DIGITAL ARCHAEOLOGY / SOUTH CHINA SEA</div><div class="chapter" id="chapter">PROLOGUE / DESCENT</div><div class="progress"><i id="bar"></i></div></div>
  <div class="hudbox" id="mission"><span class="label">CURRENT OBJECTIVE</span><strong id="missionText">完成海域观察，抵达华光礁Ⅰ号遗址</strong></div>
  <div class="stats"><div id="depth">DEPTH 00 m</div><div id="oxygen">O₂ 100%</div><div id="heading">HEADING 000°</div><div id="collected">ARCHIVE 00 / 04</div></div>
- <button id="scan">声呐扫描</button><button id="use" class="primary">调查 / 互动</button>
+ <button id="scan">声呐扫描</button><button id="audioToggle">♫ 环境声：开启</button><button id="use" class="primary">拾取 / 互动</button><aside id="pickupTray"><h4>RECOVERED SHARDS / 已拾取瓷片</h4><div id="pickupItems"></div></aside>
  <div id="lookHelp">右侧拖动：环视镜头</div>
  <div id="joystick"><div id="stick"></div></div>
  <div id="vertical"><button id="up" aria-label="上浮">↑</button><button id="down" aria-label="下潜">↓</button></div>
@@ -65,7 +65,7 @@ const $=id=>document.getElementById(id);
 const canvas=$('world');
 let renderer,scene,camera,clock,water,player,shipGroup,raycaster,resizeObserver;
 let stage='intro',depthStep=0,move={x:0,y:0},vertical=0,lookPointer=null,lastLook={x:0,y:0},yaw=0,pitch=0;
-let oxygen=100,scanUntil=0,toastTimer,nearTarget=null,targets=[],found=new Set(),archive=[],restored=false,selectedShard=null;
+let oxygen=100,scanUntil=0,toastTimer,nearTarget=null,targets=[],found=new Set(),archive=[],restored=false,selectedShard=null,inventory=[],audioCtx=null,audioNodes=[],audioOn=false,depthGroups=[],flashlight,flashCone,restoreState=null;
 const visitedDepth=new Set();
 const depthInfo=[
  {d:'0–5 m',title:'海面与礁盘上方',text:'南海西沙海域的海面受风浪与日照影响。阳光在海面形成反射与折射，礁盘浅水区常呈现明亮的蓝绿颜色。这里是进入珊瑚礁生态系统的入口。',env:'强日照、海面波动明显；浅水处能见度受浪涌、悬浮颗粒和天气影响。',life:'可观察海鸟、海面鱼群，以及浅水礁区的鱼类活动。海鸟并不生活在水下，镜头可在水面阶段看到它们。',depth:2},
@@ -90,9 +90,27 @@ function makeCoral(parent,x,y,z,scale=1,color=0x8e9b83){
  const group=new THREE.Group();group.position.set(x,y,z);group.scale.setScalar(scale);parent.add(group);
  const mat=makeMat(color);for(let i=0;i<5;i++){const h=.35+Math.random()*.65;const geo=new THREE.CylinderGeometry(.035,.09,h,6);const m=new THREE.Mesh(geo,mat);m.position.set((Math.random()-.5)*.35,h/2, (Math.random()-.5)*.3);m.rotation.z=(Math.random()-.5)*.65;group.add(m);const tip=new THREE.Mesh(new THREE.SphereGeometry(.07,6,5),mat);tip.position.copy(m.position);tip.position.y+=h/2;group.add(tip)}
 }
+function makeCeramicTexture(kind){
+ const c=document.createElement('canvas');c.width=512;c.height=512;const g=c.getContext('2d');
+ const base=kind==='celadon'?'#9baea0':'#d8d8c8';g.fillStyle=base;g.fillRect(0,0,512,512);
+ // translucent glaze mottling and fine kiln speckle
+ for(let i=0;i<4200;i++){g.fillStyle=`rgba(${kind==='celadon'?70:130},${kind==='celadon'?100:132},${kind==='celadon'?88:120},${Math.random()*.11})`;g.beginPath();g.arc(Math.random()*512,Math.random()*512,Math.random()*2.1,0,Math.PI*2);g.fill()}
+ if(kind==='ewer'){
+  // documented shoulder/neck cordons and melon-ribbed body; educational reconstruction, not a scan texture
+  for(let y of [112,132,148]){g.strokeStyle='rgba(93,116,103,.72)';g.lineWidth=3;g.beginPath();g.moveTo(0,y);g.bezierCurveTo(140,y-3,360,y+3,512,y);g.stroke()}
+  for(let i=0;i<8;i++){const x=i*64;g.strokeStyle='rgba(105,126,112,.18)';g.lineWidth=7;g.beginPath();g.moveTo(x,175);g.bezierCurveTo(x-24,260,x-18,350,x,430);g.stroke()}
+ }else if(kind==='bowl'){
+  g.strokeStyle='rgba(93,116,103,.7)';g.lineWidth=3;for(let y of [80,94,108]){g.beginPath();g.ellipse(256,y,218,28,0,0,Math.PI*2);g.stroke()}
+  g.fillStyle='rgba(80,111,95,.82)';g.font='bold 100px serif';g.textAlign='center';g.fillText('吉',256,275);
+  for(let i=0;i<24;i++){const a=i*Math.PI/12;g.strokeStyle='rgba(80,111,95,.38)';g.lineWidth=2;g.beginPath();g.moveTo(256+Math.cos(a)*130,260+Math.sin(a)*130);g.lineTo(256+Math.cos(a)*218,260+Math.sin(a)*218);g.stroke()}
+ }else{
+  g.strokeStyle='rgba(110,132,118,.5)';g.lineWidth=3;for(let i=0;i<8;i++){const a=i*Math.PI/4;g.beginPath();g.ellipse(256+Math.cos(a)*70,256+Math.sin(a)*70,32,115,a,0,Math.PI*2);g.stroke()}
+ }
+ const tex=new THREE.CanvasTexture(c);tex.colorSpace=THREE.SRGBColorSpace;tex.wrapS=tex.wrapT=THREE.RepeatWrapping;return tex;
+}
 function createPottery(kind,pos,scale=1){
  const g=new THREE.Group();g.position.set(...pos);g.scale.setScalar(scale);
- const glaze=makeMat(kind==='celadon'?0x91a99a:0xd8d8c9,.3);
+ const glaze=new THREE.MeshStandardMaterial({map:makeCeramicTexture(kind==='celadon'?'celadon':kind),color:0xffffff,roughness:.28,metalness:0.02});
  let body;
  if(kind==='ewer'){
    body=new THREE.Mesh(new THREE.LatheGeometry([new THREE.Vector2(0,0),new THREE.Vector2(.18,0),new THREE.Vector2(.28,.12),new THREE.Vector2(.42,.36),new THREE.Vector2(.38,.58),new THREE.Vector2(.25,.78),new THREE.Vector2(.16,.95),new THREE.Vector2(.19,1.02)],24),glaze);
@@ -110,45 +128,76 @@ function createPottery(kind,pos,scale=1){
  }
  g.traverse(o=>{if(o.isMesh){o.castShadow=true;o.receiveShadow=true}});return g;
 }
+function makeWoodMaterial(){
+ const c=document.createElement('canvas');c.width=512;c.height=256;const x=c.getContext('2d');
+ x.fillStyle='#554a37';x.fillRect(0,0,512,256);
+ for(let i=0;i<900;i++){const y=Math.random()*256;x.strokeStyle=`rgba(${80+Math.random()*55},${65+Math.random()*40},${42+Math.random()*25},${.08+Math.random()*.2})`;x.lineWidth=.4+Math.random()*2;x.beginPath();x.moveTo(0,y);x.bezierCurveTo(120,y-8,330,y+8,512,y+(Math.random()-.5)*8);x.stroke()}
+ for(let i=0;i<55;i++){x.fillStyle='rgba(20,25,20,.18)';x.beginPath();x.ellipse(Math.random()*512,Math.random()*256,2+Math.random()*8,1+Math.random()*3,0,0,Math.PI*2);x.fill()}
+ const tex=new THREE.CanvasTexture(c);tex.colorSpace=THREE.SRGBColorSpace;tex.wrapS=tex.wrapT=THREE.RepeatWrapping;tex.repeat.set(2,1);
+ return new THREE.MeshStandardMaterial({map:tex,color:0xb2a184,roughness:1});
+}
 function makeHull(){
  shipGroup=new THREE.Group();scene.add(shipGroup);
- const wood=makeMat(0x695d45),edge=makeMat(0x988568),dark=makeMat(0x26352f);
- // broken keel and keelson - schematic remains, not full restored hull
- const keel=new THREE.Mesh(new THREE.BoxGeometry(10,.28,.42),dark);keel.position.set(0,.15,0);shipGroup.add(keel);
- const keel2=new THREE.Mesh(new THREE.BoxGeometry(8,.18,.3),wood);keel2.position.set(0,.36,0);shipGroup.add(keel2);
- for(let i=-5;i<=5;i++){
-   const rib=new THREE.Mesh(new THREE.TorusGeometry(1.8,.09,8,24,Math.PI),edge);
-   rib.rotation.z=Math.PI;rib.position.set(i*.83,.2,0);rib.scale.set(.9,1,.8);shipGroup.add(rib);
+ const wood=makeWoodMaterial(),edge=makeMat(0x806c4d),dark=makeMat(0x302c22),coralMat=makeMat(0x817e68);
+ // Archaeological remains: a recognizable elongated V-bottom hull with exposed ribs, keel, broken strakes and transverse bulkheads.
+ const length=15.5,stations=15;
+ const keel=new THREE.Mesh(new THREE.BoxGeometry(.46,.34,length),dark);keel.position.set(0,-.58,0);shipGroup.add(keel);
+ const keelson=new THREE.Mesh(new THREE.BoxGeometry(.32,.22,length*.78),wood);keelson.position.set(0,-.32,0);shipGroup.add(keelson);
+ // Cross-section ribs: keel rises to both sides, creating the characteristic pointed V profile.
+ for(let i=0;i<stations;i++){
+   const z=-length/2+i*(length/(stations-1));
+   const ribCurve=new THREE.CatmullRomCurve3([
+    new THREE.Vector3(-2.45,.42,z),new THREE.Vector3(-1.65,.18,z),new THREE.Vector3(-.78,-.18,z),new THREE.Vector3(0,-.52,z),new THREE.Vector3(.78,-.18,z),new THREE.Vector3(1.65,.18,z),new THREE.Vector3(2.45,.42,z)
+   ]);
+   const rib=new THREE.Mesh(new THREE.TubeGeometry(ribCurve,28,.105,8,false),edge);shipGroup.add(rib);
+   // broken rib ends and iron fastening points
+   for(const side of [-1,1]){const pin=new THREE.Mesh(new THREE.SphereGeometry(.065,8,6),makeMat(0x252c2a,.45,.65));pin.position.set(side*1.58,-.18,z);shipGroup.add(pin)}
  }
- for(let i=0;i<9;i++){
-   for(let j=0;j<3;j++){
-     if((i*2+j)%5===0)continue;
-     const length=[2.25,1.75,2.1][j];
-     const plank=new THREE.Mesh(new THREE.BoxGeometry(length,.13,.22),wood);
-     plank.position.set(-2.65+j*2.55,.55+i*.13,(i-4)*.27);
-     plank.rotation.y=(i-4)*.025+(j-1)*.035;shipGroup.add(plank);
+ // Multiple longitudinal hull planks follow both sides of the V section; staggered breaks make the wreck legible.
+ for(let side of [-1,1]){
+  for(let row=0;row<5;row++){
+   for(let seg=0;seg<5;seg++){
+    if((seg+row*2+(side>0?1:0))%7===0)continue;
+    const len=2.2+Math.random()*1.0,z=-6.3+seg*2.8+(Math.random()-.5)*.18;
+    const plank=new THREE.Mesh(new THREE.BoxGeometry(.20,.17,len),wood);
+    plank.position.set(side*(.35+row*.42),-.42+row*.17,z);plank.rotation.z=side*(.10+row*.035);plank.rotation.x=(Math.random()-.5)*.035;shipGroup.add(plank);
    }
+  }
  }
- // broken ends and coral overgrowth
- for(let i=0;i<22;i++){makeCoral(shipGroup,(Math.random()-.5)*9,.45+Math.random()*.45,(Math.random()-.5)*2,.55+Math.random()*.65,i%2?0x657d6d:0x9a9274)}
- shipGroup.position.set(0,-1.4,-7);
+ // Two transverse bulkhead remnants and floor boards reveal the internal compartment structure.
+ for(const z of [-3.9,1.1,5.1]){
+   const bulk=new THREE.Mesh(new THREE.BoxGeometry(3.35,.16,.18),edge);bulk.position.set(0,.05,z);bulk.rotation.x=.04;shipGroup.add(bulk);
+   for(let k=-2;k<=2;k++){const board=new THREE.Mesh(new THREE.BoxGeometry(.48,.12,1.45),wood);board.position.set(k*.52,-.05,z-.8);shipGroup.add(board)}
+ }
+ // Detached timber, broken plank ends and encrustation. Keep the main silhouette visible.
+ for(let i=0;i<12;i++){const plank=new THREE.Mesh(new THREE.BoxGeometry(.16,.13,1.1+Math.random()*1.6),wood);plank.position.set((Math.random()-.5)*5,-.35+Math.random()*.5,(Math.random()-.5)*14);plank.rotation.y=(Math.random()-.5)*.7;plank.rotation.z=(Math.random()-.5)*.3;shipGroup.add(plank)}
+ for(let i=0;i<16;i++)makeCoral(shipGroup,(Math.random()-.5)*4.6,-.5+Math.random()*.8,(Math.random()-.5)*13,.45+Math.random()*.65,i%2?0x657d6d:0x9a9274);
+ shipGroup.position.set(0,-2.25,-9);shipGroup.rotation.y=-.16;
 }
+
 function makeFish(parent,x,y,z,color=0x9bbdba){
  const g=new THREE.Group();g.position.set(x,y,z);const mat=makeMat(color,.45);
  const body=new THREE.Mesh(new THREE.SphereGeometry(.18,10,8),mat);body.scale.set(1,.58,.45);g.add(body);
  const tail=new THREE.Mesh(new THREE.ConeGeometry(.12,.28,4),mat);tail.position.x=-.25;tail.rotation.z=Math.PI/2;g.add(tail);
  return g;
 }
+function makeShardMesh(kind,index,pos){
+ const shape=new THREE.Shape();const pts=[[-.36,-.18],[-.16,-.31],[.25,-.27],[.38,-.02],[.21,.28],[-.22,.24]];shape.moveTo(pts[0][0],pts[0][1]);for(let i=1;i<pts.length;i++)shape.lineTo(pts[i][0],pts[i][1]);shape.closePath();
+ const geo=new THREE.ExtrudeGeometry(shape,{depth:.055,bevelEnabled:true,bevelSegments:2,steps:1,bevelSize:.025,bevelThickness:.018});
+ const mat=new THREE.MeshStandardMaterial({map:makeCeramicTexture(kind==='ji-bowl'?'bowl':kind==='ewer'?'ewer':'bottle'),color:0xffffff,roughness:.42,side:THREE.DoubleSide});
+ const mesh=new THREE.Mesh(geo,mat);mesh.position.set(...pos);mesh.rotation.x=-Math.PI/2+(Math.random()-.5)*.18;mesh.rotation.z=(index-1.5)*.38;mesh.castShadow=true;mesh.receiveShadow=true;return mesh;
+}
 function setup(){
  renderer=new THREE.WebGLRenderer({canvas,antialias:true,alpha:false});renderer.setPixelRatio(Math.min(devicePixelRatio,1.6));renderer.setSize(innerWidth,innerHeight);renderer.outputColorSpace=THREE.SRGBColorSpace;renderer.toneMapping=THREE.ACESFilmicToneMapping;renderer.toneMappingExposure=1.1;
  scene=new THREE.Scene();scene.background=new THREE.Color(0x0a4055);scene.fog=new THREE.FogExp2(0x0a4055,.035);
  camera=new THREE.PerspectiveCamera(72,innerWidth/innerHeight,.1,180);camera.position.set(0,2.2,9);
+ // Camera-mounted diver lamp: the spotlight and soft cone always follow the exact viewing direction.
+ flashlight=new THREE.SpotLight(0xe8f4e8,3.2,17,Math.PI/7,.42,1.4);flashlight.position.set(0,0,0);flashlight.target.position.set(0,0,-1);camera.add(flashlight);camera.add(flashlight.target);
+ const coneGeo=new THREE.ConeGeometry(1.0,9,32,1,true);flashCone=new THREE.Mesh(coneGeo,new THREE.MeshBasicMaterial({color:0xd8eee7,transparent:true,opacity:.055,depthWrite:false,side:THREE.DoubleSide}));flashCone.rotation.x=-Math.PI/2;flashCone.position.set(0,0,-4.5);camera.add(flashCone);scene.add(camera);
  clock=new THREE.Clock();raycaster=new THREE.Raycaster();
  scene.add(new THREE.HemisphereLight(0xbce5e5,0x26352d,1.3));
  const sun=new THREE.DirectionalLight(0xc9e8e7,2.0);sun.position.set(-8,14,5);scene.add(sun);
- const fill=new THREE.PointLight(0x75c9d0,1.2,22);fill.position.set(2,1,-4);scene.add(fill);
- // Soft shallow-water light shafts
- for(let i=0;i<4;i++){const beam=new THREE.Mesh(new THREE.ConeGeometry(1.5+i*.35,10,18,1,true),new THREE.MeshBasicMaterial({color:0xbce9e2,transparent:true,opacity:.045,depthWrite:false,side:THREE.DoubleSide}));beam.position.set(-8+i*5,2.2,-7-i*2);beam.rotation.z=.08*(i-1.5);scene.add(beam)}
+ const fill=new THREE.PointLight(0x75c9d0,.45,18);fill.position.set(2,1,-4);scene.add(fill);
  // Suspended water particles
  const particlePositions=new Float32Array(540*3);for(let i=0;i<540;i++){particlePositions[i*3]=(Math.random()-.5)*34;particlePositions[i*3+1]=-2.8+Math.random()*7;particlePositions[i*3+2]=(Math.random()-.5)*36}
  const particleGeometry=new THREE.BufferGeometry();particleGeometry.setAttribute('position',new THREE.BufferAttribute(particlePositions,3));
@@ -157,19 +206,25 @@ function setup(){
  const sand=new THREE.Mesh(new THREE.PlaneGeometry(80,80),new THREE.MeshStandardMaterial({color:0x9a9a80,roughness:1,transparent:true,opacity:.28}));sand.rotation.x=-Math.PI/2;sand.position.y=-3.38;scene.add(sand);
  for(let i=0;i<90;i++){const rock=new THREE.Mesh(new THREE.DodecahedronGeometry(.2+Math.random()*.5,0),makeMat(i%3?0x687c70:0x9c9b7a));rock.position.set((Math.random()-.5)*34,-3.25,(Math.random()-.5)*32);rock.scale.y=.45;scene.add(rock)}
  for(let i=0;i<32;i++)makeCoral(scene,(Math.random()-.5)*30,-3.2,(Math.random()-.5)*28,.5+Math.random()*1.4,[0x8c9a7b,0x607c78,0xa69a78][i%3]);
- for(let i=0;i<28;i++){const f=makeFish(scene,(Math.random()-.5)*25,-1.8+Math.random()*3,-4-Math.random()*24,[0xa9c9c1,0x9d9a70,0x789c9b][i%3]);f.userData.phase=Math.random()*6.28;f.userData.baseX=f.position.x}
+ for(let i=0;i<28;i++){const f=makeFish(scene,(Math.random()-.5)*25,-1.8+Math.random()*3,-4-Math.random()*24,[0xa9c9c1,0x9d9a70,0x789c9b][i%3]);f.userData.phase=Math.random()*6.28;f.userData.baseX=f.position.x;f.userData.baseZ=f.position.z}
+ buildDepthWorlds();depthGroups.forEach((g,n)=>g.visible=n===1);
  makeHull();
  // Four separate discoverables, spaced through the wreck survey zone
- const ewer=createPottery('ewer',[-5,-2.55,-8],1.15);scene.add(ewer);
- const bowl=createPottery('bowl',[4,-2.8,-5],1.1);scene.add(bowl);
- const bottle=createPottery('bottle',[7,-2.8,-13],1.05);scene.add(bottle);
- const timber=new THREE.Mesh(new THREE.BoxGeometry(2.7,.18,.25),makeMat(0x78694d));timber.position.set(-7,-2.9,-3);timber.rotation.z=.13;scene.add(timber);
- addTarget('ewer','南宋青白釉弦纹执壶',ewer,'artifact');
- addTarget('ji-bowl','南宋青釉刻划纹“吉”字瓷碗',bowl,'artifact');
- addTarget('flower-bottle','南宋青白釉刻花纹花口瓶',bottle,'artifact');
+ const ewer=createPottery('ewer',[-5,-2.55,-8],1.15);ewer.visible=false;scene.add(ewer);
+ const bowl=createPottery('bowl',[4,-2.8,-5],1.1);bowl.visible=false;scene.add(bowl);
+ const bottle=createPottery('bottle',[7,-2.8,-13],1.05);bottle.visible=false;scene.add(bottle);
+ // Individual broken sherds are scattered around the archaeological cargo area; each pickup is a separate find.
+ const shardDefs=[
+  ['ewer',[-5.8,-3.28,-7.2]],['ewer',[-4.5,-3.27,-8.2]],['ewer',[-5.1,-3.26,-9.1]],['ewer',[-6.3,-3.27,-9.4]],
+  ['ji-bowl',[3.4,-3.27,-4.2]],['ji-bowl',[4.4,-3.27,-5.2]],['ji-bowl',[5.2,-3.27,-5.8]],['ji-bowl',[3.8,-3.27,-6.3]],
+  ['flower-bottle',[6.2,-3.27,-12.3]],['flower-bottle',[7.3,-3.27,-13.1]],['flower-bottle',[8.1,-3.27,-13.8]],['flower-bottle',[6.8,-3.27,-14.4]]
+ ];
+ shardDefs.forEach(([kind,pos],i)=>{const sh=makeShardMesh(kind,i%4,pos);scene.add(sh);addTarget(kind+'-'+i%4+'-'+i,kind==='ewer'?'青白釉执壶瓷片':kind==='ji-bowl'?'青釉刻划纹碗瓷片':'青白釉花口瓶瓷片',sh,'shard');});
+ const timber=new THREE.Mesh(new THREE.BoxGeometry(2.7,.18,.25),makeWoodMaterial());timber.position.set(-7,-2.9,-3);timber.rotation.z=.13;scene.add(timber);
  addTarget('hull','船体木构件 / 龙骨与肋骨',timber,'hull');
  player=new THREE.Vector3(0,0.1,5);
  camera.position.set(player.x,player.y,player.z);
+ scene.children.forEach(o=>{if(!o.isLight&&o!==camera&&!depthGroups.includes(o))o.userData.reefBase=true;});
  window.addEventListener('resize',onResize);
  renderer.setAnimationLoop(animate);
 }
@@ -185,12 +240,12 @@ function addTarget(id,label,obj,type){
 }
 function onResize(){if(!renderer)return;camera.aspect=innerWidth/innerHeight;camera.updateProjectionMatrix();renderer.setSize(innerWidth,innerHeight);renderer.setPixelRatio(Math.min(devicePixelRatio,1.6))}
 function setLook(){const dir=new THREE.Vector3(Math.sin(yaw)*Math.cos(pitch),Math.sin(pitch),-Math.cos(yaw)*Math.cos(pitch));camera.lookAt(camera.position.clone().add(dir))}
-function updateHud(){const depth=Math.max(0,Math.round(player.y<0?Math.abs(player.y)*3:0));$('depth').textContent='DEPTH '+String(depth).padStart(2,'0')+' m';$('oxygen').textContent='O₂ '+Math.round(oxygen)+'%';$('heading').textContent='HEADING '+String((Math.round(yaw*180/Math.PI)+360)%360).padStart(3,'0')+'°';$('collected').textContent='ARCHIVE '+String(found.size).padStart(2,'0')+' / 04'}
+function updateHud(){const depth=Math.max(0,Math.round(player.y<0?Math.abs(player.y)*3:0));$('depth').textContent='DEPTH '+String(depth).padStart(2,'0')+' m';$('oxygen').textContent='O₂ '+Math.round(oxygen)+'%';$('heading').textContent='HEADING '+String((Math.round(yaw*180/Math.PI)+360)%360).padStart(3,'0')+'°';$('collected').textContent='SHARDS '+String(inventory.length).padStart(2,'0')+' / 12'}
 function animate(){
  if(!renderer)return;const dt=Math.min(clock.getDelta(),.04),t=clock.elapsedTime;
  // particle-like water motes
  if(stage==='explore'){
-   const forward=new THREE.Vector3(-Math.sin(yaw),0,-Math.cos(yaw));const right=new THREE.Vector3(Math.cos(yaw),0,-Math.sin(yaw));
+   const forward=new THREE.Vector3(Math.sin(yaw),0,-Math.cos(yaw));const right=new THREE.Vector3(Math.cos(yaw),0,Math.sin(yaw));
    const speed=4.1;player.addScaledVector(forward,-move.y*speed*dt);player.addScaledVector(right,move.x*speed*dt);player.y+=vertical*2.1*dt;
    player.x=THREE.MathUtils.clamp(player.x,-17,17);player.z=THREE.MathUtils.clamp(player.z,-21,11);player.y=THREE.MathUtils.clamp(player.y,-2.4,1.5);
    camera.position.copy(player);setLook();
@@ -203,9 +258,9 @@ function animate(){
      const d=player.distanceTo(target.obj.getWorldPosition(new THREE.Vector3()));if(d<nd){nd=d;nearest=target}
    }
    nearTarget=nd<4.8?nearest:null;
-   $('use').textContent=nearTarget?'调查 / 记录':'靠近目标';$('use').disabled=!nearTarget;
-   shipGroup.rotation.y=Math.sin(t*.12)*.015;
-   scene.children.forEach(o=>{if(o.userData.phase!==undefined){o.position.x=o.userData.baseX+Math.sin(t*.55+o.userData.phase)*.9;o.position.z+=Math.sin(t*.25+o.userData.phase)*.0007}});
+   $('use').textContent=nearTarget?(nearTarget.type==='shard'?'拾取瓷片':'记录船体'):'靠近目标';$('use').disabled=!nearTarget;
+
+   scene.traverse(o=>{if(o.userData.phase!==undefined){o.position.x=o.userData.baseX+Math.sin(t*.55+o.userData.phase)*.9;o.position.z=o.userData.baseZ+Math.sin(t*.25+o.userData.phase)*.45}});
    scene.background.lerp(new THREE.Color(0x0a4055),.02);
    if(Date.now()<scanUntil){/* scan ring visual is rendered as a temporary HUD cue */$('hint').textContent='声呐回波：正在分析周围结构';$('hint').classList.add('show')}else if(!nearTarget){$('hint').classList.remove('show')}
  }
@@ -213,23 +268,35 @@ function animate(){
 }
 function showDepth(i){depthStep=i;const d=depthInfo[i];$('depthKicker').textContent='DESCENT / '+String(i+1).padStart(2,'0')+' · '+d.d;$('depthTitle').textContent=d.title;$('depthText').textContent=d.text;$('depthEnv').textContent=d.env;$('depthLife').textContent=d.life;$('depthTabs').innerHTML=depthInfo.map((x,n)=>`<button data-depth="${n}" class="${n===i?'active':''}">${x.d}</button>`).join('');document.querySelectorAll('[data-depth]').forEach(b=>b.onclick=()=>{showDepth(Number(b.dataset.depth));});showPanel('depthPanel');}
 function beginDescent(){stage='descent';setChapter('PROLOGUE / DESCENT',.05);showDepth(0)}
-$('begin').onclick=beginDescent;
-$('skipIntro').onclick=()=>startExplore();
+$('begin').onclick=()=>{startAmbient();beginDescent()};
+$('skipIntro').onclick=()=>{startAmbient();startExplore()};
 $('depthNext').onclick=()=>{if(depthStep<depthInfo.length-1){showDepth(depthStep+1)}else{hidePanel('depthPanel');startExplore()}};
 $('depthClose').onclick=()=>startExplore();
-function startExplore(){hidePanel('depthPanel');hidePanel('intro');stage='explore';player.set(0,.2,5);yaw=0;pitch=-.08;oxygen=100;scene.background.setHex(0x0a4055);scene.fog.color.setHex(0x0a4055);scene.fog.density=.018;setChapter('FIELD SURVEY / SHALLOW REEF',.28);setMission('沿船体遗址移动，调查船体结构并发现独立器物');toast('已抵达华光礁Ⅰ号浅水遗址调查区');}
+function startExplore(){hidePanel('depthPanel');hidePanel('intro');stage='explore';player.set(0,.2,5);yaw=0;pitch=-.08;oxygen=100;showDepthWorld(1);if(flashlight){flashlight.intensity=2.8;flashlight.distance=15;flashCone.material.opacity=.045}scene.background.setHex(0x0a4055);scene.fog.color.setHex(0x0a4055);scene.fog.density=.018;setChapter('FIELD SURVEY / SHALLOW REEF',.28);setMission('沿船体残骸移动，逐块拾取散落瓷片；靠近后使用调查键');toast('已抵达华光礁Ⅰ号浅水遗址调查区');}
+function addInventoryShards(targetId){
+ const parts=targetId.split('-');const artifactId=parts[0]==='ji'?'ji-bowl':parts[0]==='flower'?'flower-bottle':'ewer';
+ const index=Number(parts[parts.length-1]);const a=artifactData.find(x=>x.id===artifactId);if(!a)return;
+ if(inventory.some(x=>x.id===targetId))return;
+ inventory.push({id:targetId,artifactId,index:index%a.parts.length,label:a.parts[index%a.parts.length],used:false});renderInventory();
+}
+
+function renderShardCanvas(canvas,shard){const c=canvas.getContext('2d');c.clearRect(0,0,canvas.width,canvas.height);c.fillStyle='#b9c1b5';c.fillRect(0,0,canvas.width,canvas.height);c.save();c.translate(canvas.width/2,canvas.height/2);c.rotate((shard.index-1)*.13);c.beginPath();c.moveTo(-canvas.width*.38,-canvas.height*.24);c.lineTo(canvas.width*.18,-canvas.height*.42);c.lineTo(canvas.width*.42,-canvas.height*.08);c.lineTo(canvas.width*.25,canvas.height*.38);c.lineTo(-canvas.width*.3,canvas.height*.25);c.closePath();c.fillStyle=shard.artifactId==='ji-bowl'?'#a9b9a9':'#d8d9ca';c.fill();c.strokeStyle='#e7e6d9';c.lineWidth=3;c.stroke();c.strokeStyle='rgba(95,120,105,.7)';c.lineWidth=2;if(sh.artifactId==='ewer'){for(let k=0;k<3;k++){c.beginPath();c.moveTo(-20,-10+k*7);c.lineTo(25,-10+k*7);c.stroke()}}else if(sh.artifactId==='ji-bowl'){c.beginPath();c.arc(0,0,18,0,Math.PI*2);c.stroke();c.fillStyle='rgba(75,100,83,.8)';c.font='bold 22px serif';c.textAlign='center';c.fillText('吉',0,8)}else{for(let k=0;k<4;k++){c.beginPath();c.moveTo(-18,-14+k*8);c.quadraticCurveTo(0,-20+k*8,18,-14+k*8);c.stroke()}}c.restore()}
+function renderInventory(){const tray=$('pickupTray'),box=$('pickupItems');box.innerHTML='';inventory.forEach(sh=>{const b=document.createElement('div');b.className='pickup-chip'+(sh.used?' used':'');b.draggable=true;b.dataset.shard=sh.id;const cv=document.createElement('canvas');cv.width=120;cv.height=80;renderShardCanvas(cv,sh);const tx=document.createElement('span');tx.textContent=sh.label;b.append(cv,tx);b.addEventListener('dragstart',e=>e.dataTransfer.setData('text/plain',sh.id));box.appendChild(b)});tray.classList.toggle('show',inventory.length>0);}
+function getArtifactIdFromTarget(id){if(id.startsWith('ji-bowl-'))return 'ji-bowl';if(id.startsWith('flower-bottle-'))return 'flower-bottle';return 'ewer'}
 function openRecord(target){
- target.done=true;found.add(target.id);if(!targets.some(t=>!t.done))$('hint').classList.remove('show');
- // Important: completed marker and object highlight are removed from active target list
- if(target.obj.material){/* keep object visible as a find, but no marker or interaction hotspot */}
- const data=artifactData.find(a=>a.id===target.id);
- if(target.id==='hull'){archive.push('hull');addText($('panelContent'),`<div class="kicker">FIELD RECORD / HULL STRUCTURE</div><h2>船体结构调查完成</h2><p>你记录了船体残存木构件。公开资料显示，华光礁Ⅰ号遗址可辨认龙骨、龙骨翼板、抱梁肋骨与船板。残船长约18.4米、残宽约9米。当前游戏模型是结构性教学重构，不是原始扫描模型。</p><div class="fact"><b>调查状态</b><span>已记录。该目标的活动标记已经移除，后续不会重复提示。</span></div><div class="meta">SOURCE / HAINAN MUSEUM</div><div class="actions"><button class="primary" id="recordNext">继续探索</button></div>`)}
- else if(data){archive.push(target.id);addText($('panelContent'),`<div class="kicker">ARTIFACT DISCOVERED / ${archive.length}</div><h2>${data.name}</h2><div class="meta"><span>${data.type}</span><span>UNLOCKED</span></div><p>${data.detail}</p><div class="fact"><b>出水依据</b><span>${data.source}</span></div><div class="fact"><b>后续任务</b><span>该器物已加入考古档案。收集更多器物后可进入独立修复台，完成对应的整器数字重构。</span></div><div class="small">资料：${data.ref}</div><div class="actions"><button class="primary" id="recordNext">继续探索</button></div>`)}
- $('panelContent').querySelector('#recordNext').onclick=()=>{hidePanel('panel');setMission('已调查目标标记消失。继续寻找其他未发现器物。');if(found.size===4){setChapter('RESTORATION / LAB',.78);setMission('全部调查完成：进入修复实验室');setTimeout(openRestoration,300)}};
+ target.done=true;found.add(target.id);target.marker.visible=false;target.obj.visible=false;
+ if(target.id==='hull'){
+  archive.push('hull');addText($('panelContent'),`<div class="kicker">FIELD RECORD / HULL STRUCTURE</div><h2>船体结构记录</h2><p>已记录龙骨、龙骨翼板、抱梁肋骨和多层船板。华光礁Ⅰ号发现时仅存船底部摊散在海底，残长约18.4米、残宽约9米。此处模型是依据博物馆公布结构制作的教学性重构。</p><div class="actions"><button class="primary" id="recordNext">继续探索</button></div>`)
+ }else{
+  addInventoryShards(target.id);const artifactId=getArtifactIdFromTarget(target.id),data=artifactData.find(a=>a.id===artifactId);const count=inventory.filter(x=>x.artifactId===artifactId).length;if(!archive.includes(artifactId))archive.push(artifactId);
+  addText($('panelContent'),`<div class="kicker">CERAMIC SHARD RECOVERED</div><h2>${target.label}</h2><p>已拾取 1 块独立瓷片，并显示在右侧收集栏。继续在沉船周围寻找同一器物的其他碎片；每件器物分别收集、分别修复。</p><div class="fact"><b>器物资料</b><span>${data.detail}</span></div><div class="fact"><b>当前收集进度</b><span>${data.name}：${count} / 4 块</span></div><div class="actions"><button class="primary" id="recordNext">继续探索</button>${count>=4?'<button id="goRestore">进入该器物修复</button>':''}</div>`)
+  const go=$('panelContent').querySelector('#goRestore');if(go)go.onclick=()=>{hidePanel('panel');openRestoration(artifactId)};
+ }
+ $('panelContent').querySelector('#recordNext').onclick=()=>{hidePanel('panel');setMission('继续寻找散落瓷片；每件器物收集满 4 块后即可进入对应修复台。')};
  showPanel('panel');updateHud();
 }
-$('use').onclick=()=>{if(nearTarget)openRecord(nearTarget)};
-$('scan').onclick=()=>{scanUntil=Date.now()+4500;let remaining=targets.filter(t=>!t.done).length;toast('声呐扫描完成：发现 '+remaining+' 个未调查目标方向');$('hint').textContent='声呐回波：未调查目标已定位';$('hint').classList.add('show');setTimeout(()=>$('hint').classList.remove('show'),4000)};
+$('use').onclick=()=>{if(nearTarget)openRecord(nearTarget);else if(inventory.length>=4)openRestoration()};
+$('scan').onclick=()=>{scanUntil=Date.now()+4500;let remaining=targets.filter(t=>!t.done).length;toast('声呐扫描完成：发现 '+remaining+' 个未拾取目标方向');$('hint').textContent='声呐回波：未调查目标已定位';$('hint').classList.add('show');setTimeout(()=>$('hint').classList.remove('show'),4000)};
 function bindJoystick(){
  const base=$('joystick'),knob=$('stick');let active=false,pid=null;
  function update(e){const r=base.getBoundingClientRect();let dx=e.clientX-(r.left+r.width/2),dy=e.clientY-(r.top+r.height/2),len=Math.hypot(dx,dy),max=r.width*.31;if(len>max){dx=dx/len*max;dy=dy/len*max}knob.style.transform=`translate(${dx}px,${dy}px)`;move={x:dx/max,y:dy/max}}
@@ -243,43 +310,80 @@ function bindJoystick(){
  canvas.addEventListener('pointermove',e=>{if(lookPointer!==e.pointerId)return;const dx=e.clientX-lastLook.x,dy=e.clientY-lastLook.y;yaw-=dx*.004;pitch=THREE.MathUtils.clamp(pitch-dy*.003,-1.05,.75);lastLook={x:e.clientX,y:e.clientY}});
  const releaseLook=()=>lookPointer=null;canvas.addEventListener('pointerup',releaseLook);canvas.addEventListener('pointercancel',releaseLook);
 }
-function openRestoration(){
- stage='restore';hidePanel('panel');$('restoreContent').innerHTML=`<div class="kicker">CONSERVATION LAB / 01</div><h2>南宋青白釉弦纹执壶 · 整器修复</h2><p>修复对象依据海南省博物馆公布的真实出水器物资料建立数字重构。公开记录尺寸：高19.3厘米、口径11.3厘米、足径7.8厘米；器形包括盘口、阔颈、瓜棱形鼓腹、曲柄和细长流。当前模型用于教学展示，不等同于原器扫描数据。</p><div id="restore"><div class="vesselView"><canvas id="restoreCanvas"></canvas></div><div><div class="fact"><b>修复步骤</b><span>依次完成壶身、壶流、曲柄、盘口与颈部四个结构模块。每一步都需要识别部件的正确位置。</span></div><div class="slots" id="slots"></div><div class="shards" id="shards"></div><div class="small" id="restoreFeedback">选择一块碎片，再选择它应当归属的结构位置。</div></div></div><div class="actions"><button id="finishRestore" class="primary" disabled>完成整器复原</button><button id="exitRestore">返回遗址档案</button></div>`;
- const slots=$('slots'),shards=$('shards');const order=[0,1,2,3];let completed=new Set();
- slots.innerHTML=artifactData[0].parts.map((p,i)=>`<button class="slot" data-slot="${i}"><span>${String(i+1).padStart(2,'0')} / ${p}</span><span>待匹配</span></button>`).join('');
- const fragmentClues=['A / 大腹弧面片','B / 细长管状片','C / 弧形带状片','D / 口沿环形片'];
- const fragmentTargets=[0,1,2,3];
- shards.innerHTML=[2,0,3,1].map(i=>`<button class="shard" data-shard="${i}">碎片 ${fragmentClues[i]}</button>`).join('');
- let selected=null;
- function matchShard(shardIndex,slotIndex){
-   if(shardIndex===null)return;
-   if(fragmentTargets[shardIndex]===slotIndex&&!completed.has(slotIndex)){
-     completed.add(slotIndex);const slot=slots.querySelector(`[data-slot="${slotIndex}"]`);slot.classList.add('done');slot.lastElementChild.textContent='已拼合 ✓';
-     const piece=shards.querySelector(`[data-shard="${shardIndex}"]`);piece.disabled=true;piece.classList.remove('selected');selected=null;
-     $('restoreFeedback').textContent='断口与器型结构匹配。已完成 '+completed.size+'/4';
-     if(completed.size===4)$('finishRestore').disabled=false;
-   }else{$('restoreFeedback').textContent='位置不匹配：请比较碎片弧度、截面与器物结构。';}
+function openRestoration(artifactId='ewer'){
+ stage='restore';hidePanel('panel');const data=artifactData.find(x=>x.id===artifactId)||artifactData[0];
+ const shards=inventory.filter(x=>x.artifactId===artifactId).slice(0,4);
+ if(shards.length<4){toast(data.name+'碎片尚未收集齐：还需要 '+(4-shards.length)+' 块');stage='explore';return}
+ const refs={ewer:{url:'https://www.hainanmuseum.org/cms/1/image/public/202310/20231010121606_d7rsbjbr6f.html',caption:'海南省博物馆公开藏品照片：南宋青白釉弦纹执壶'},'ji-bowl':{url:'https://vscs.cri.cn/oss/image/1cf02db3c1194003b85bf39139babac5.1024x683.jpg',caption:'南海之声公开报道配图：华光礁Ⅰ号出水青釉刻划花瓷碗'},'flower-bottle':{url:'',caption:'目前未取得可确认对应此件出水器物的独立高清原图，使用器型与纹饰描述制作教学重构'}};
+ const ref=refs[artifactId];
+ $('restoreContent').innerHTML=`<div class="kicker">CONSERVATION LAB / CERAMIC REASSEMBLY</div><h2>${data.name} · 碎片拼合</h2><p>${data.detail} 将右侧已拾取瓷片拖到左侧完整器型轮廓的对应部位。拼合不是文字配对，而是根据器型位置、曲率和纹饰线索进行视觉拼接。</p><div id="restore"><div class="restoreStage" id="restoreStage"><canvas id="restoreCanvas"></canvas><div class="dropHint">将右侧瓷片拖到左侧器物轮廓，完成整器拼合</div></div><div><figure class="referenceShot">${ref.url?`<img src="${ref.url}" alt="${data.name}公开实物参考图" referrerpolicy="no-referrer" onerror="this.style.display='none'">`:''}<figcaption>${ref.caption}。照片用于实物比对；模型仍为教学性数字重构，不宣称是原器三维扫描。</figcaption></figure><div class="fact"><b>已收集瓷片</b><span id="restoreCount">${shards.length} / 4</span></div><div class="shards" id="shards"></div><div class="small" id="restoreFeedback">拖动瓷片到左侧轮廓的对应位置，完成后会显示已拼合状态。</div></div></div><div class="actions"><button id="finishRestore" class="primary" disabled>完成整器复原</button><button id="exitRestore">返回遗址继续探索</button></div>`;
+ const stageEl=$('restoreStage'),cv=$('restoreCanvas'),ctx=cv.getContext('2d');let placed=new Map();const labels=data.parts;
+ $('shards').innerHTML=shards.map(sh=>`<button class="shard" data-shard="${sh.id}"><canvas width="120" height="80"></canvas><span>${sh.label}</span></button>`).join('');$('shards').querySelectorAll('canvas').forEach((c,i)=>renderShardCanvas(c,shards[i]));
+ function zonesFor(){if(artifactId==='ewer')return [{x:.5,y:.60,r:55,label:labels[0]},{x:.78,y:.17,r:30,label:labels[1]},{x:.28,y:.48,r:32,label:labels[2]},{x:.5,y:.20,r:29,label:labels[3]}];if(artifactId==='ji-bowl')return [{x:.5,y:.24,r:38,label:labels[0]},{x:.5,y:.55,r:60,label:labels[1]},{x:.5,y:.46,r:26,label:labels[2]},{x:.5,y:.82,r:28,label:labels[3]}];return [{x:.5,y:.17,r:43,label:labels[0]},{x:.5,y:.34,r:30,label:labels[1]},{x:.5,y:.60,r:62,label:labels[2]},{x:.5,y:.84,r:28,label:labels[3]}]}
+ function drawBoard(){const w=stageEl.clientWidth,h=stageEl.clientHeight,dpr=Math.min(devicePixelRatio||1,1.5);if(!w||!h)return;cv.width=w*dpr;cv.height=h*dpr;ctx.setTransform(dpr,0,0,dpr,0,0);ctx.clearRect(0,0,w,h);const cx=w*.5,top=h*.08;
+  // full silhouette: shaded ceramic body, not a text-only matching interface
+  const grad=ctx.createLinearGradient(cx-100,0,cx+100,0);grad.addColorStop(0,'#8e9f99');grad.addColorStop(.28,'#e0e3d8');grad.addColorStop(.62,'#c9d5c9');grad.addColorStop(1,'#81958d');ctx.fillStyle=grad;ctx.strokeStyle='rgba(241,240,224,.9)';ctx.lineWidth=2.5;ctx.save();ctx.translate(cx,top);
+  if(artifactId==='ewer'){
+   ctx.beginPath();ctx.moveTo(-22,20);ctx.lineTo(-27,55);ctx.bezierCurveTo(-65,85,-88,145,-58,208);ctx.quadraticCurveTo(0,230,58,208);ctx.bezierCurveTo(88,145,65,85,27,55);ctx.lineTo(22,20);ctx.closePath();ctx.fill();ctx.stroke();
+   ctx.beginPath();ctx.moveTo(20,45);ctx.lineTo(80,8);ctx.lineTo(118,2);ctx.lineTo(112,12);ctx.lineTo(80,17);ctx.stroke();ctx.beginPath();ctx.moveTo(-24,76);ctx.bezierCurveTo(-115,20,-128,145,-55,157);ctx.stroke();
+   for(let y of [85,98,112]){ctx.beginPath();ctx.ellipse(0,y,48,8,0,0,Math.PI*2);ctx.strokeStyle='rgba(92,119,107,.65)';ctx.lineWidth=2;ctx.stroke()}
+  }else if(artifactId==='ji-bowl'){
+   ctx.beginPath();ctx.moveTo(-105,38);ctx.quadraticCurveTo(-85,168,-45,188);ctx.quadraticCurveTo(0,205,45,188);ctx.quadraticCurveTo(85,168,105,38);ctx.quadraticCurveTo(0,58,-105,38);ctx.closePath();ctx.fill();ctx.stroke();ctx.beginPath();ctx.ellipse(0,39,105,17,0,0,Math.PI*2);ctx.stroke();ctx.fillStyle='rgba(80,112,96,.9)';ctx.font='bold 42px serif';ctx.textAlign='center';ctx.fillText('吉',0,137);for(let y of [65,76,87]){ctx.beginPath();ctx.ellipse(0,y,80,9,0,0,Math.PI*2);ctx.strokeStyle='rgba(80,112,96,.6)';ctx.stroke()}
+  }else{
+   ctx.beginPath();ctx.moveTo(-20,18);ctx.lineTo(-42,48);ctx.bezierCurveTo(-75,90,-86,142,-64,198);ctx.quadraticCurveTo(0,220,64,198);ctx.bezierCurveTo(86,142,75,90,42,48);ctx.lineTo(20,18);ctx.lineTo(20,-5);ctx.lineTo(38,-12);ctx.lineTo(48,8);ctx.lineTo(30,22);ctx.lineTo(18,18);ctx.closePath();ctx.fill();ctx.stroke();ctx.beginPath();ctx.moveTo(-48,10);ctx.lineTo(-34,-7);ctx.lineTo(-20,10);ctx.lineTo(-7,-7);ctx.lineTo(7,10);ctx.lineTo(20,-7);ctx.lineTo(34,10);ctx.lineTo(48,-7);ctx.stroke();for(let y of [80,94,108]){ctx.beginPath();ctx.ellipse(0,y,45,7,0,0,Math.PI*2);ctx.strokeStyle='rgba(92,119,107,.65)';ctx.stroke()}
+  }
+  ctx.restore();
+  const zones=zonesFor();zones.forEach((z,i)=>{const x=w*z.x,y=h*z.y;ctx.beginPath();ctx.arc(x,y,z.r,0,Math.PI*2);ctx.fillStyle=placed.has(i)?'rgba(145,190,164,.4)':'rgba(216,201,158,.10)';ctx.fill();ctx.strokeStyle=placed.has(i)?'#a8d2b8':'#e1cf9e';ctx.setLineDash(placed.has(i)?[]:[5,5]);ctx.stroke();ctx.setLineDash([]);ctx.fillStyle='#f0eee0';ctx.font='10px sans-serif';ctx.textAlign='center';ctx.fillText(placed.has(i)?'已拼合 ✓':z.label,x,y+4)});
+  placed.forEach((sh,i)=>{const z=zones[i];ctx.save();ctx.translate(w*z.x,h*z.y);ctx.rotate((i-1)*.08);ctx.fillStyle='#d9ded0';ctx.strokeStyle='#fff7df';ctx.lineWidth=2;ctx.beginPath();ctx.moveTo(-18,-12);ctx.lineTo(12,-17);ctx.lineTo(21,8);ctx.lineTo(-8,17);ctx.closePath();ctx.fill();ctx.stroke();ctx.restore()});
  }
- shards.querySelectorAll('[data-shard]').forEach(b=>{
-   b.onclick=()=>{selected=Number(b.dataset.shard);shards.querySelectorAll('.shard').forEach(x=>x.classList.toggle('selected',x===b));$('restoreFeedback').textContent='已选中 '+fragmentClues[selected]+'，拖动到右侧对应结构，或先选中再点击结构槽位。'};
-   b.addEventListener('pointerup',e=>{const el=document.elementFromPoint(e.clientX,e.clientY);const slot=el?.closest?.('[data-slot]');if(slot)matchShard(Number(b.dataset.shard),Number(slot.dataset.slot))});
- });
- slots.querySelectorAll('[data-slot]').forEach(b=>b.onclick=()=>{const i=Number(b.dataset.slot);if(selected===null){$('restoreFeedback').textContent='请先选择下方对应碎片。';return}matchShard(selected,i)});
- // Render a full assembled 3D vessel in the restoration preview
- const rc=$('restoreCanvas'),rr=new THREE.WebGLRenderer({canvas:rc,alpha:true,antialias:true});rr.setPixelRatio(Math.min(devicePixelRatio,1.5));rr.setSize(rc.clientWidth,rc.clientHeight,false);const rs=new THREE.Scene();rs.background=new THREE.Color(0x25495a);const cam=new THREE.PerspectiveCamera(36,rc.clientWidth/rc.clientHeight,.1,50);cam.position.set(3,2.2,5);cam.lookAt(0,.6,0);rs.add(new THREE.HemisphereLight(0xffffff,0x53605a,2));const dl=new THREE.DirectionalLight(0xffffff,2);dl.position.set(3,6,4);rs.add(dl);const obj=createPottery('ewer',[0,0,0],1.3);rs.add(obj);let anim=0;function spin(){if(!document.body.contains(rc))return;anim+=.008;obj.rotation.y=anim;rr.render(rs,cam);requestAnimationFrame(spin)}spin();
- $('finishRestore').onclick=()=>{restored=true;hidePanel('restorePanel');stage='archive';setChapter('ARCHIVE / COMPLETE',1);$('endCount').textContent=String(found.size).padStart(2,'0');showPanel('end');};
- $('exitRestore').onclick=()=>{hidePanel('restorePanel');stage='explore';toast('已返回遗址调查记录')};
- showPanel('restorePanel');
+ drawBoard();new ResizeObserver(drawBoard).observe(stageEl);
+ function targetZone(x,y){const r=stageEl.getBoundingClientRect(),nx=(x-r.left)/r.width,ny=(y-r.top)/r.height;if(artifactId==='ewer'){if(nx>.62&&ny<.42)return 1;if(nx<.42&&ny>.28&&ny<.68)return 2;if(ny<.38&&nx>.38&&nx<.62)return 3;if(ny>.40&&ny<.83)return 0}else if(artifactId==='ji-bowl'){if(ny<.36)return 0;if(ny>.72)return 3;if(nx>.36&&nx<.64&&ny>.37&&ny<.55)return 2;if(ny>=.36&&ny<=.75)return 1}else{if(ny<.28)return 0;if(ny<.46)return 1;if(ny>.74)return 3;if(ny>=.42&&ny<=.76)return 2}return -1}
+ function placeShard(id,x,y){const sh=shards.find(a=>a.id===id);if(!sh||sh.used)return;const zone=targetZone(x,y),expected=sh.index%4;if(zone===expected&&!placed.has(zone)){placed.set(zone,sh);sh.used=true;const b=$('shards').querySelector(`[data-shard="${id}"]`);if(b)b.classList.add('used');$('restoreFeedback').textContent='碎片断口与器型位置匹配：'+labels[zone]+' 已拼合。';drawBoard();if(placed.size===4){$('finishRestore').disabled=false;$('restoreFeedback').textContent='四块碎片已完成拼合。整器数字重构完成，可以归档。'}}else{$('restoreFeedback').textContent='位置不匹配：请对照器物轮廓、弧度和纹饰方向重新尝试。'}}
+ $('shards').querySelectorAll('.shard').forEach(b=>{const id=b.dataset.shard;b.addEventListener('pointerup',e=>{if(stageEl.contains(document.elementFromPoint(e.clientX,e.clientY)))placeShard(id,e.clientX,e.clientY)});b.addEventListener('dragstart',e=>e.dataTransfer.setData('text/plain',id))});stageEl.addEventListener('dragover',e=>e.preventDefault());stageEl.addEventListener('drop',e=>{e.preventDefault();placeShard(e.dataTransfer.getData('text/plain'),e.clientX,e.clientY)});
+ $('finishRestore').onclick=()=>{restored=true;hidePanel('restorePanel');stage='archive';setChapter('ARCHIVE / COMPLETE',1);$('endCount').textContent=String(found.size).padStart(2,'0');showPanel('end')};$('exitRestore').onclick=()=>{hidePanel('restorePanel');stage='explore';toast('已返回遗址调查区')};showPanel('restorePanel');
 }
 $('restart').onclick=()=>location.reload();
 $('viewArchive').onclick=()=>{hidePanel('end');openArchive()};
 function openArchive(){const html=archive.map(id=>{const a=artifactData.find(x=>x.id===id);return `<div class="archiveItem"><b>${a.name}</b><span>${a.detail}</span><div class="small">${a.ref}</div></div>`}).join('');$('archiveContent').innerHTML=`<div class="kicker">FIELD ARCHIVE / DISCOVERED OBJECTS</div><h2>考古调查档案</h2><p>以下为本次体验已调查并解锁的独立对象。未调查目标不显示在已完成档案中。</p><div class="archiveList">${html||'<p>尚无调查记录。</p>'}</div><div class="actions"><button class="primary" id="backEnd">返回</button></div>`;$('backEnd').onclick=()=>{hidePanel('archivePanel');showPanel('end')};showPanel('archivePanel')}
-function setupDepthEnvironment(){
- // Descent prologue is represented by scene mood changes, not a false deep-water route to the wreck.
- const colors=[0x62a8b2,0x24728a,0x123f5b,0x071b2b];
- const i=Math.min(depthStep,3);scene.background.setHex(colors[i]);scene.fog.color.setHex(colors[i]);scene.fog.density=[.008,.018,.027,.055][i];
+function buildDepthWorlds(){
+ // Each educational depth chapter has its own actual 3D backdrop, not only a text/color swap.
+ const makeGroup=()=>{const g=new THREE.Group();scene.add(g);depthGroups.push(g);return g};
+ const surface=makeGroup();
+ const sky=new THREE.Mesh(new THREE.SphereGeometry(46,32,20,0,Math.PI*2,0,Math.PI/2),new THREE.MeshBasicMaterial({color:0x77cbd0,side:THREE.BackSide}));sky.position.y=8;surface.add(sky);
+ const sea=new THREE.Mesh(new THREE.PlaneGeometry(90,90,1,1),new THREE.MeshPhongMaterial({color:0x2a9eaa,transparent:true,opacity:.68,side:THREE.DoubleSide,shininess:100}));sea.rotation.x=-Math.PI/2;sea.position.y=1.5;surface.add(sea);
+ for(let i=0;i<7;i++){const bird=new THREE.Mesh(new THREE.TorusGeometry(.22,.025,5,16,Math.PI),new THREE.MeshBasicMaterial({color:0x263b3b}));bird.position.set(-9+i*3,6+Math.sin(i)*.6,-12);bird.rotation.x=Math.PI/2;surface.add(bird)}
+ const reef=makeGroup();
+ for(let i=0;i<12;i++){const f=makeFish(reef,(Math.random()-.5)*24,-1+Math.random()*2,-4-Math.random()*22,[0xb5c6b0,0xd0b987,0x8baeb0][i%3]);f.userData.phase=Math.random()*6.28;f.userData.baseX=f.position.x;f.userData.baseZ=f.position.z;}
+ for(let i=0;i<38;i++){const rock=new THREE.Mesh(new THREE.DodecahedronGeometry(.7+Math.random()*1.4,1),makeMat([0x9a9276,0x6c897c,0x8c9d8b][i%3]));rock.position.set((Math.random()-.5)*34,-2.6,(Math.random()-.5)*34);rock.scale.y=.45;reef.add(rock);makeCoral(reef,rock.position.x,-2.35,rock.position.z,.6+Math.random()*1.1,[0x8f9c80,0x7b938e,0xa99b7b][i%3])}
+ const meso=makeGroup();
+ for(let i=0;i<7;i++){const f=makeFish(meso,(Math.random()-.5)*20,-.5+Math.random()*2,-6-Math.random()*20,0x597f8a);f.scale.setScalar(.72);f.userData.phase=Math.random()*6.28;f.userData.baseX=f.position.x;f.userData.baseZ=f.position.z;}
+ for(let i=0;i<22;i++){const fan=new THREE.Group();fan.position.set((Math.random()-.5)*30,-2.2,(Math.random()-.5)*28);const m=makeMat(i%2?0x526e79:0x6b687e);for(let j=0;j<7;j++){const branch=new THREE.Mesh(new THREE.CylinderGeometry(.018,.045,1.5+Math.random()*1.8,6),m);branch.position.set((Math.random()-.5)*.8,.9,0);branch.rotation.z=(Math.random()-.5)*.7;fan.add(branch)}meso.add(fan)}
+ const deep=makeGroup();
+ for(let i=0;i<20;i++){const orb=new THREE.Mesh(new THREE.SphereGeometry(.09+Math.random()*.12,12,8),new THREE.MeshBasicMaterial({color:i%2?0x62d8d0:0x7a9cff,emissive:0x246d9a,transparent:true,opacity:.85}));orb.position.set((Math.random()-.5)*26,-1+Math.random()*5,-5-Math.random()*24);deep.add(orb);const glow=new THREE.PointLight(0x4ebacb,.5,3);glow.position.copy(orb.position);deep.add(glow)}
+ depthGroups.forEach((g,i)=>g.visible=i===0);
 }
+function showDepthWorld(i){depthGroups.forEach((g,n)=>g.visible=n===i);scene.children.forEach(o=>{if(o.userData.reefBase)o.visible=(i===1&&stage==='explore')});if(stage==='descent'&&camera){camera.position.set(0,[3,.2,-.5,-.5][i],7);yaw=0;pitch=[-.16,-.08,-.05,-.04][i];setLook()}const colors=[0x5bb6c0,0x1d7184,0x103b5a,0x020b18];const fog=[0x70bfc5,0x1b687c,0x0b2c48,0x020914];scene.background.setHex(colors[i]);scene.fog.color.setHex(fog[i]);scene.fog.density=[.003,.012,.026,.065][i];
+ if(flashlight){flashlight.intensity=i===3?4.5:2.8;flashlight.distance=i===3?22:15;flashCone.material.opacity=i===3?.10:.045}
+}
+
+function setupDepthEnvironment(){showDepthWorld(Math.min(depthStep,3));}
 function showDepth(i){depthStep=i;const d=depthInfo[i];$('depthKicker').textContent='DESCENT / '+String(i+1).padStart(2,'0')+' · '+d.d;$('depthTitle').textContent=d.title;$('depthText').textContent=d.text;$('depthEnv').textContent=d.env;$('depthLife').textContent=d.life;$('depthTabs').innerHTML=depthInfo.map((x,n)=>`<button data-depth="${n}" class="${n===i?'active':''}">${x.d}</button>`).join('');document.querySelectorAll('[data-depth]').forEach(b=>b.onclick=()=>showDepth(Number(b.dataset.depth)));setupDepthEnvironment();showPanel('depthPanel')}
+function startAmbient(){
+ if(audioOn)return;const AC=window.AudioContext||window.webkitAudioContext;if(!AC){toast('当前浏览器不支持环境音频');return}
+ audioCtx=audioCtx||new AC();if(audioCtx.state==='suspended')audioCtx.resume();
+ const master=audioCtx.createGain();master.gain.value=.24;master.connect(audioCtx.destination);audioNodes.push(master);
+ // generated underwater ambience: filtered noise, slow sub-bass swell and sparse bubble tones; no external copyrighted audio.
+ const buffer=audioCtx.createBuffer(1,audioCtx.sampleRate*3,audioCtx.sampleRate),data=buffer.getChannelData(0);for(let i=0;i<data.length;i++)data[i]=(Math.random()*2-1)*.32;
+ const noise=audioCtx.createBufferSource();noise.buffer=buffer;noise.loop=true;const low=audioCtx.createBiquadFilter();low.type='lowpass';low.frequency.value=420;const ng=audioCtx.createGain();ng.gain.value=.16;noise.connect(low).connect(ng).connect(master);noise.start();audioNodes.push(noise);
+ const osc=audioCtx.createOscillator(),og=audioCtx.createGain(),filter=audioCtx.createBiquadFilter();osc.type='sine';osc.frequency.value=54;filter.type='lowpass';filter.frequency.value=110;og.gain.value=.12;osc.connect(filter).connect(og).connect(master);osc.start();audioNodes.push(osc);
+ const lfo=audioCtx.createOscillator(),lg=audioCtx.createGain();lfo.frequency.value=.09;lg.gain.value=24;lfo.connect(lg).connect(osc.frequency);lfo.start();audioNodes.push(lfo);
+ // Soft original ambient chord bed (A2-E3-A3), slowly breathing under the underwater texture.
+ [110,164.81,220].forEach((hz,i)=>{const pad=audioCtx.createOscillator(),gain=audioCtx.createGain(),lp=audioCtx.createBiquadFilter();pad.type='sine';pad.frequency.value=hz;lp.type='lowpass';lp.frequency.value=360;gain.gain.value=[.018,.012,.009][i];pad.connect(lp).connect(gain).connect(master);pad.start();audioNodes.push(pad)});
+ audioOn=true;$('audioToggle').textContent='♫ 环境声/音乐：关闭';toast('水下环境声已开启');
+}
+function stopAmbient(){audioNodes.forEach(n=>{try{n.stop?.()}catch(e){}});audioNodes=[];audioOn=false;$('audioToggle').textContent='♫ 环境声/音乐：开启'}
+$('audioToggle').onclick=()=>audioOn?stopAmbient():startAmbient();
+
 setup();bindJoystick();
 })();
 </script>
